@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091e38">
+  <meta name="description" content="探索內在、擁抱改變，開啟更好的人生旅程。">
+  <title>心靈成長 Journey｜探索內在・重啟人生</title>
+  <link rel="icon" href="./images/journey-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+<link id="journey-inside-nav-unified-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap">
+<style id="journey-inside-nav-unified">
+/* Journey Inside navigation baseline */
+.site-header {
+  font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  color: #fff;
+}
+.site-header * { -webkit-tap-highlight-color: transparent; }
+.site-header a, .site-header button { color: inherit; font-family: inherit; }
+.site-header .brand, .site-header .brand-copy { color: #fbf6eb; }
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  text-decoration: none;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+}
+.site-header .brand-mark {
+  display: block;
+  width: 39px !important;
+  height: 32px !important;
+  flex: 0 0 auto;
+  object-fit: contain;
+  transform: none !important;
+  fill: none;
+  stroke: #f5d880;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+.site-header .brand strong,
+.site-header .brand-copy strong {
+  display: block;
+  color: inherit;
+  font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+.site-header .brand strong span,
+.site-header .brand strong b { letter-spacing: .01em; font-weight: 500; }
+.site-header .brand-copy { display: flex; flex-direction: column; gap: 2px; }
+.site-header .brand small,
+.site-header .brand-copy small {
+  display: block;
+  margin-top: 3px;
+  color: #e4edf4;
+  font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', serif;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+.site-header .primary-nav,
+.site-header .nav-links,
+.site-header .nav-links { font-family: 'Noto Sans TC', sans-serif; }
+.site-header .primary-nav,
+.site-header .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(5px, 1.15vw, 19px);
+  flex: 1;
+  margin-left: auto;
+}
+.site-header .primary-nav .nav-link,
+.site-header .primary-nav a,
+.site-header .nav-links button,
+.site-header .nav-links a,
+.site-header .nav-links .nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px clamp(7px, .95vw, 13px);
+  border-radius: 30px;
+  color: #f5f6f8;
+  background: transparent;
+  font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: normal;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .2s, background .2s, transform .2s;
+}
+.site-header .nav-links button,
+.site-header .nav-links a { font-weight: 600; letter-spacing: normal; }
+.site-header .primary-nav .nav-link:hover,
+.site-header .primary-nav a:hover,
+.site-header .nav-links button:hover,
+.site-header .nav-links a:hover { color: #f7c63d; background: rgba(255,255,255,.12); }
+.site-header .primary-nav .nav-link.active,
+.site-header .primary-nav .nav-link.is-current,
+.site-header .primary-nav a.active,
+.site-header .primary-nav a.is-current,
+.site-header .nav-links button.active,
+.site-header .nav-links a.active,
+.site-header .nav-links .nav-link.active {
+  background: #f7c63d;
+  color: #182039;
+  border-radius: 24px;
+  padding: 9px 24px;
+  font-weight: 600;
+  box-shadow: 0 1px 9px rgba(11,19,29,.16);
+}
+.site-header .icon-button,
+.site-header .mobile-menu,
+.site-header .menu-trigger,
+.site-header .menu-toggle,
+.site-header .search-toggle,
+.site-header .search-trigger {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+.site-header .icon-button:hover,
+.site-header .mobile-menu:hover,
+.site-header .menu-trigger:hover,
+.site-header .menu-toggle:hover,
+.site-header .search-toggle:hover,
+.site-header .search-trigger:hover,
+.site-header [aria-expanded="true"] { color: #f7c63d; background: rgba(255,255,255,.12); }
+.site-header .icon-button svg,
+.site-header .mobile-menu svg,
+.site-header .menu-trigger svg,
+.site-header .menu-toggle svg,
+.site-header .search-toggle svg,
+.site-header .search-trigger svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.site-header .header-actions, .site-header .nav-actions { display: flex; align-items: center; gap: 5px; }
+.site-header .nav-actions { gap: 5px; }
+.site-header :is(a,button):focus-visible, .site-header input:focus-visible { outline: 3px solid #e8b531; outline-offset: 3px; }
+.site-header .mobile-nav,
+.site-header .search-panel { font-family: 'Noto Sans TC', sans-serif; }
+.site-header .mobile-nav a { font-family: 'Noto Sans TC', sans-serif; }
+
+@media (max-width: 900px) {
+  .site-header { gap: 10px; }
+  .site-header .primary-nav, .site-header .nav-links { gap: 4px; }
+  .site-header .primary-nav .nav-link,
+  .site-header .primary-nav a,
+  .site-header .nav-links button,
+  .site-header .nav-links a { padding-inline: 9px; font-size: 13px; }
+  .site-header .primary-nav .nav-link.active,
+  .site-header .nav-links button.active { padding-inline: 14px; }
+}
+@media (max-width: 680px) {
+  .site-header { height: 64px; min-height: 64px; padding-inline: 16px; }
+  .site-header .brand { min-width: 0; }
+  .site-header .brand strong, .site-header .brand-copy strong { font-size: 14px; }
+  .site-header .brand small, .site-header .brand-copy small { display: none; }
+  .site-header .brand-mark { width: 31px !important; height: 24px !important; }
+  .site-header .mobile-menu, .site-header .menu-trigger, .site-header .menu-toggle { display: grid; }
+}
+@media (max-width: 420px) { .site-header .header-actions, .site-header .nav-actions { margin-left: auto; } }
+
+/* Shared responsive navigation overrides */
+@media (max-width: 800px) {
+  .site-header .primary-nav { display: none; }
+  .site-header .primary-nav.is-open { display: flex; }
+  .site-header .mobile-menu, .site-header .menu-trigger, .site-header .menu-toggle { display: grid; }
+}
+@media (max-width: 680px) {
+  .site-header .nav-links { display: none; }
+  .site-header .nav-links.open, .site-header .nav-links.is-open { display: flex; }
+}
+</style>
+</head>
+<body>
+  <div class="journey-page">
+    <header class="site-header">
+      <button class="brand" type="button" data-target="top" aria-label="回到首頁">
+        <img class="brand-mark" src="./images/journey-logo.svg" alt="" aria-hidden="true">
+        <span><strong>心靈成長 Journey</strong><small>探索內在・重啟人生</small></span>
+      </button>
+
+      <nav class="nav-links" id="primary-nav" aria-label="主要導覽">
+        <button type="button" class="active" data-target="top">首頁</button>
+        <button type="button" data-target="concepts">七大觀念</button>
+        <button type="button" data-target="actions">人生啟示</button>
+        <button type="button" data-target="finale">自我實踐</button>
+        <button type="button" data-target="footer">關於我們</button>
+      </nav>
+
+      <div class="header-actions">
+        <input id="site-search" class="search-input" type="search" placeholder="搜尋主題..." aria-label="搜尋主題" hidden autocomplete="off">
+        <button class="icon-button" type="button" id="search-toggle" aria-label="搜尋" aria-expanded="false" aria-controls="site-search">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"/><path d="m16 16 5 5"/></svg>
+          <span class="search-close-icon" hidden aria-hidden="true">×</span>
+        </button>
+        <button class="mobile-menu" type="button" id="menu-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="primary-nav">
+          <span class="menu-icon" aria-hidden="true">☰</span>
+          <span class="close-icon" aria-hidden="true" hidden>×</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section-image" aria-label="你的形象，決定你的命運">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">心靈成長 Journey</p>
+          <h1>你的形象，<br>決定你的<span>命運</span></h1>
+          <div class="gold-rule"></div>
+          <p class="hero-subtitle">卡爾・榮格：改變內在形象，就能改變人生軌跡</p>
+          <p class="hero-copy">你如何看待自己，決定你的人生方向。<br>改變內在認知，開啟全新的人生可能。</p>
+          <button class="gold-button" type="button" id="hero-video">觀看影片 <span aria-hidden="true">▶</span></button>
+        </div>
+        <div class="hero-side-note">改變自己，<br>遇見更好的未來</div>
+      </section>
+
+      <section class="quote-section section-image" id="insight">
+        <div class="quote-portrait" aria-hidden="true"></div>
+        <div class="quote-copy">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote>你必須改變你看待自己的方式，<br>才能改變你的人生。</blockquote>
+          <cite>— 卡爾・榮格　Carl Jung</cite>
+        </div>
+        <div class="quote-explore">
+          <h2>為什麼有些人總是重複相似的人生困境？</h2>
+          <p>答案，或許不在外在世界，而在你內在的形象。<br>當你開始覺察、改變與成長，就能打破命運的循環，活出真正的自己。</p>
+          <button class="outline-button" type="button" data-target="concepts">探索更多 <span aria-hidden="true">›</span></button>
+        </div>
+      </section>
+
+      <section class="concepts-section" id="concepts" aria-labelledby="concepts-heading">
+        <div class="section-heading"><span aria-hidden="true"></span><h2 id="concepts-heading">七個重要觀念：改變內在形象，重塑人生軌跡</h2><span aria-hidden="true"></span></div>
+        <div class="concept-grid">
+          <button class="concept-card" type="button" data-concept="0" aria-pressed="false">
+            <div class="concept-image" style="background-image: url('./images/concept-1.jpg')"><b aria-hidden="true">01</b></div>
+            <div class="concept-text"><h3><span>你如何看待自己<br></span><span>影響你如何過人生<br></span></h3><p>改變對自己的認知，就能改變選擇與命運。</p><small>點擊探索</small></div>
+          </button>
+          <button class="concept-card" type="button" data-concept="1" aria-pressed="false">
+            <div class="concept-image" style="background-image: url('./images/concept-2.jpg')"><b aria-hidden="true">02</b></div>
+            <div class="concept-text"><h3><span>人格面具<br></span><span>不是真正的自己<br></span></h3><p>別讓社會期待，取代了真實的自我。</p><small>點擊探索</small></div>
+          </button>
+          <button class="concept-card" type="button" data-concept="2" aria-pressed="false">
+            <div class="concept-image" style="background-image: url('./images/concept-3.jpg')"><b aria-hidden="true">03</b></div>
+            <div class="concept-text"><h3><span>面對自己的陰影<br></span><span>才能突破困境<br></span></h3><p>接納內在的黑暗，才能迎向完整的自己。</p><small>點擊探索</small></div>
+          </button>
+          <button class="concept-card" type="button" data-concept="3" aria-pressed="false">
+            <div class="concept-image" style="background-image: url('./images/concept-4.jpg')"><b aria-hidden="true">04</b></div>
+            <div class="concept-text"><h3><span>不要讓過去<br></span><span>決定未來<br></span></h3><p>覺察舊有模式，創造不同的人生。</p><small>點擊探索</small></div>
+          </button>
+          <button class="concept-card" type="button" data-concept="4" aria-pressed="false">
+            <div class="concept-image" style="background-image: url('./images/concept-5.jpg')"><b aria-hidden="true">05</b></div>
+            <div class="concept-text"><h3><span>停止向外尋求<br></span><span>認同<br></span></h3><p>建立內在價值，不再依賴別人。</p><small>點擊探索</small></div>
+          </button>
+          <button class="concept-card" type="button" data-concept="5" aria-pressed="false">
+            <div class="concept-image" style="background-image: url('./images/concept-6.jpg')"><b aria-hidden="true">06</b></div>
+            <div class="concept-text"><h3><span>收回投射<br></span><span>重新認識自己<br></span></h3><p>從他人身上，看見自己的內心。</p><small>點擊探索</small></div>
+          </button>
+          <button class="concept-card" type="button" data-concept="6" aria-pressed="false">
+            <div class="concept-image" style="background-image: url('./images/concept-7.jpg')"><b aria-hidden="true">07</b></div>
+            <div class="concept-text"><h3><span>成為完整的人<br></span><span>而不是完美的人<br></span></h3><p>接納光明與黑暗，活出真實的自己。</p><small>點擊探索</small></div>
+          </button>
+        </div>
+      </section>
+
+      <section class="actions-section section-image" id="actions" aria-labelledby="actions-heading">
+        <div class="section-heading light"><span aria-hidden="true"></span><h2 id="actions-heading">八・影片帶給我們最重要的人生啟示</h2><span aria-hidden="true"></span></div>
+        <div class="action-grid">
+          <button class="action-card" type="button" data-target="finale" style="background-image: linear-gradient(90deg, #0a274ad8, #0b294c55), url('./images/action-1.jpg')">
+            <div class="action-card-content"><b aria-hidden="true">01</b><h3>改變自我認知</h3><p>不要用過去的失敗<br>定義現在的自己。</p><small>從看見自己開始</small></div>
+          </button>
+          <button class="action-card" type="button" data-target="finale" style="background-image: linear-gradient(90deg, #0a274ad8, #0b294c55), url('./images/action-2.jpg')">
+            <div class="action-card-content"><b aria-hidden="true">02</b><h3>提升自我覺察</h3><p>看見自己的情緒、<br>恐懼與行為模式。</p><small>每天留一點時間給自己</small></div>
+          </button>
+          <button class="action-card" type="button" data-target="finale" style="background-image: linear-gradient(90deg, #0a274ad8, #0b294c55), url('./images/action-3.jpg')">
+            <div class="action-card-content"><b aria-hidden="true">03</b><h3>建立內在價值</h3><p>不再依賴別人的評價<br>決定自己的價值。</p><small>活出你相信的樣子</small></div>
+          </button>
+        </div>
+      </section>
+
+      <section class="finale section-image" id="finale" aria-labelledby="finale-heading">
+        <div class="finale-overlay" aria-hidden="true"></div>
+        <div class="finale-copy"><p id="finale-heading">真正改變命運的力量，<br>不是外在形象有多光鮮，<br>而是<span>內在是否清醒、獨立與強大。</span></p></div>
+        <div class="finale-note">放下過去，<br>認識自己，<br>活出更好的未來。</div>
+        <button class="gold-button finale-button" type="button" id="finale-video">開啟你的覺醒之旅 <span aria-hidden="true">›</span></button>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="footer-brand"><img class="brand-mark" src="./images/journey-logo.svg" alt="" aria-hidden="true"><strong>心靈成長 Journey</strong><i aria-hidden="true"></i><span>探索內在・擁抱改變・迎向更好的人生</span></div>
+      <nav class="socials" aria-label="社群與訂閱連結">
+        <a aria-label="YouTube" href="https://youtube.com" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="23" height="23" fill="currentColor" aria-hidden="true"><path d="M23 7a3 3 0 0 0-2.1-2.1C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7a31 31 0 0 0-.5 5 31 31 0 0 0 .5 5 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5A3 3 0 0 0 23 17a31 31 0 0 0 .5-5 31 31 0 0 0-.5-5ZM9.7 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+        <a aria-label="Facebook" href="https://facebook.com" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="23" height="23" fill="currentColor" aria-hidden="true"><path d="M13.3 21v-8h2.8l.4-3.2h-3.2V7.7c0-.9.3-1.6 1.6-1.6h1.7V3.2c-.3 0-1.3-.2-2.6-.2-2.7 0-4.5 1.7-4.5 4.6v2.2h-3v3.2h3v8h3.8Z"/></svg></a>
+        <a aria-label="RSS" href="./feed.xml"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="19" r="2"/><path d="M3 11a10 10 0 0 1 10 10M3 4a17 17 0 0 1 17 17"/></svg></a>
+      </nav>
+    </footer>
+
+    <div class="modal-backdrop" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-title" hidden>
+      <div class="video-modal">
+        <button class="modal-close" type="button" id="modal-close" aria-label="關閉影片">×</button>
+        <div class="video-placeholder"><span aria-hidden="true">▶</span><p id="video-title">覺醒之旅｜預告影片</p><small>這是一個關於看見自己、重新選擇人生的故事。</small></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

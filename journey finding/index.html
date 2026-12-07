@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092642">
+  <meta name="description" content="在孤獨中認識自己，接納內在陰影，走出自己的方向。以卡爾・榮格的思想為引，探索七個重要觀念與五個內在修煉。">
+  <title>心靈成長 Journey｜敢於獨自在黑暗中前行的人</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+<link id="journey-inside-nav-unified-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap">
+<style id="journey-inside-nav-unified">
+/* Journey Inside navigation baseline */
+.site-header {
+  font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  color: #fff;
+}
+.site-header * { -webkit-tap-highlight-color: transparent; }
+.site-header a, .site-header button { color: inherit; font-family: inherit; }
+.site-header .brand, .site-header .brand-copy { color: #fbf6eb; }
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  text-decoration: none;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+}
+.site-header .brand-mark {
+  display: block;
+  width: 39px !important;
+  height: 32px !important;
+  flex: 0 0 auto;
+  object-fit: contain;
+  transform: none !important;
+  fill: none;
+  stroke: #f5d880;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+.site-header .brand strong,
+.site-header .brand-copy strong {
+  display: block;
+  color: inherit;
+  font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+.site-header .brand strong span,
+.site-header .brand strong b { letter-spacing: .01em; font-weight: 500; }
+.site-header .brand-copy { display: flex; flex-direction: column; gap: 2px; }
+.site-header .brand small,
+.site-header .brand-copy small {
+  display: block;
+  margin-top: 3px;
+  color: #e4edf4;
+  font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', serif;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+.site-header .primary-nav,
+.site-header .nav-links,
+.site-header .nav-links { font-family: 'Noto Sans TC', sans-serif; }
+.site-header .primary-nav,
+.site-header .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(5px, 1.15vw, 19px);
+  flex: 1;
+  margin-left: auto;
+}
+.site-header .primary-nav .nav-link,
+.site-header .primary-nav a,
+.site-header .nav-links button,
+.site-header .nav-links a,
+.site-header .nav-links .nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px clamp(7px, .95vw, 13px);
+  border-radius: 30px;
+  color: #f5f6f8;
+  background: transparent;
+  font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: normal;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .2s, background .2s, transform .2s;
+}
+.site-header .nav-links button,
+.site-header .nav-links a { font-weight: 600; letter-spacing: normal; }
+.site-header .primary-nav .nav-link:hover,
+.site-header .primary-nav a:hover,
+.site-header .nav-links button:hover,
+.site-header .nav-links a:hover { color: #f7c63d; background: rgba(255,255,255,.12); }
+.site-header .primary-nav .nav-link.active,
+.site-header .primary-nav .nav-link.is-current,
+.site-header .primary-nav a.active,
+.site-header .primary-nav a.is-current,
+.site-header .nav-links button.active,
+.site-header .nav-links a.active,
+.site-header .nav-links .nav-link.active {
+  background: #f7c63d;
+  color: #182039;
+  border-radius: 24px;
+  padding: 9px 24px;
+  font-weight: 600;
+  box-shadow: 0 1px 9px rgba(11,19,29,.16);
+}
+.site-header .icon-button,
+.site-header .mobile-menu,
+.site-header .menu-trigger,
+.site-header .menu-toggle,
+.site-header .search-toggle,
+.site-header .search-trigger {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+.site-header .icon-button:hover,
+.site-header .mobile-menu:hover,
+.site-header .menu-trigger:hover,
+.site-header .menu-toggle:hover,
+.site-header .search-toggle:hover,
+.site-header .search-trigger:hover,
+.site-header [aria-expanded="true"] { color: #f7c63d; background: rgba(255,255,255,.12); }
+.site-header .icon-button svg,
+.site-header .mobile-menu svg,
+.site-header .menu-trigger svg,
+.site-header .menu-toggle svg,
+.site-header .search-toggle svg,
+.site-header .search-trigger svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.site-header .header-actions, .site-header .nav-actions { display: flex; align-items: center; gap: 5px; }
+.site-header .nav-actions { gap: 5px; }
+.site-header :is(a,button):focus-visible, .site-header input:focus-visible { outline: 3px solid #e8b531; outline-offset: 3px; }
+.site-header .mobile-nav,
+.site-header .search-panel { font-family: 'Noto Sans TC', sans-serif; }
+.site-header .mobile-nav a { font-family: 'Noto Sans TC', sans-serif; }
+
+@media (max-width: 900px) {
+  .site-header { gap: 10px; }
+  .site-header .primary-nav, .site-header .nav-links { gap: 4px; }
+  .site-header .primary-nav .nav-link,
+  .site-header .primary-nav a,
+  .site-header .nav-links button,
+  .site-header .nav-links a { padding-inline: 9px; font-size: 13px; }
+  .site-header .primary-nav .nav-link.active,
+  .site-header .nav-links button.active { padding-inline: 14px; }
+}
+@media (max-width: 680px) {
+  .site-header { height: 64px; min-height: 64px; padding-inline: 16px; }
+  .site-header .brand { min-width: 0; }
+  .site-header .brand strong, .site-header .brand-copy strong { font-size: 14px; }
+  .site-header .brand small, .site-header .brand-copy small { display: none; }
+  .site-header .brand-mark { width: 31px !important; height: 24px !important; }
+  .site-header .mobile-menu, .site-header .menu-trigger, .site-header .menu-toggle { display: grid; }
+}
+@media (max-width: 420px) { .site-header .header-actions, .site-header .nav-actions { margin-left: auto; } }
+
+/* Shared responsive navigation overrides */
+@media (max-width: 800px) {
+  .site-header .primary-nav { display: none; }
+  .site-header .primary-nav.is-open { display: flex; }
+  .site-header .mobile-menu, .site-header .menu-trigger, .site-header .menu-toggle { display: grid; }
+}
+@media (max-width: 680px) {
+  .site-header .nav-links { display: none; }
+  .site-header .nav-links.open, .site-header .nav-links.is-open { display: flex; }
+}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header" id="top">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="心靈成長 Journey 首頁">
+        <img class="brand-mark" src="./images/journey-logo.svg" alt="" aria-hidden="true">
+        <span>心靈成長 <b>Journey</b></span>
+      </a>
+      <nav class="primary-nav" aria-label="主要導覽">
+        <a class="nav-link active" href="#top">首頁</a>
+        <a class="nav-link" href="#concepts">七大觀念</a>
+        <a class="nav-link" href="#wisdom">人生啟示</a>
+        <a class="nav-link" href="#practice">五個修煉</a>
+        <a class="nav-link" href="#quote">經典語錄</a>
+        <a class="nav-link" href="#about">關於我們</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button search-trigger" type="button" aria-label="搜尋七個觀念" aria-haspopup="dialog" aria-controls="search-dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        </button>
+        <button class="icon-button menu-trigger" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="行動版導覽" hidden>
+      <a href="#top">首頁</a><a href="#concepts">七大觀念</a><a href="#wisdom">人生啟示</a><a href="#practice">五個修煉</a><a href="#quote">經典語錄</a><a href="#about">關於我們</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="hero-content page-width">
+        <p class="eyebrow">一段回到內心的旅程</p>
+        <h1 id="hero-title">敢於獨自在黑暗中前行的人，<br>注定<span>不平凡</span></h1>
+        <p class="hero-subtitle"><span></span>卡爾・榮格：在黑暗中尋找真正的自己<span></span></p>
+        <p class="hero-copy">真正的成長，往往不是在人群的掌聲中發生，<br>而是在沒有人理解、沒有人陪伴的時候，仍然有勇氣走自己的路。</p>
+        <a class="button button-gold" href="#concepts">探索更多 <span aria-hidden="true">›</span></a>
+      </div>
+      <div class="hero-note" aria-hidden="true">向內而行　／　向光而生</div>
+    </section>
+
+    <section class="quote-band" id="quote" aria-labelledby="quote-heading">
+      <div class="quote-photo-wrap">
+        <img src="./images/jung-portrait.jpg" alt="卡爾・榮格的歷史肖像" class="jung-photo" loading="lazy">
+        <span class="photo-caption">Carl Gustav Jung</span>
+      </div>
+      <div class="quote-copy">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote>孤獨不是失去世界，<br>而是重新找回自己。</blockquote>
+        <p class="quote-attribution">— 卡爾・榮格 <span>Carl Jung</span></p>
+      </div>
+      <div class="quote-about" id="about">
+        <h2 id="quote-heading">關於榮格與自我覺醒</h2>
+        <p>榮格的分析心理學告訴我們：<br>每個人內心都有光與暗；唯有勇敢面對自己的陰影，<br class="desktop-break">才能整合內在，活出完整而獨特的自己。</p>
+        <a class="button button-outline" href="#wisdom">深入了解 <span aria-hidden="true">›</span></a>
+      </div>
+      <div class="mandala" aria-hidden="true"></div>
+    </section>
+
+    <section class="concepts section-paper" id="concepts" aria-labelledby="concepts-heading">
+      <div class="section-heading">
+        <span class="heading-line"></span><h2 id="concepts-heading">七個重要觀念：在黑暗中，看見更完整的自己</h2><span class="heading-line"></span>
+      </div>
+      <p class="section-intro">每一步回到內心的選擇，都讓你更靠近真正的自己。</p>
+      <div class="concept-grid" id="concept-grid">
+        <button class="concept-card" type="button" data-title="孤獨，是認識自己的開始" data-detail="很多人害怕孤獨，因此不斷尋找社交、陪伴與外界認同。但真正的成長，有時需要離開喧鬧的環境，安靜地面對自己。當你不再害怕獨處，才有機會聽見內心真正的聲音。" data-image="./images/solitary-pier.jpg">
+          <span class="card-number">1</span><img src="./images/solitary-pier.jpg" alt="晨霧湖面延伸出去的木棧道" loading="lazy"><span class="card-title">孤獨，是認識<br>自己的開始</span><span class="card-summary">不再害怕獨處，<br>才有機會聽見<br>內心真正的聲音。</span><span class="card-more">閱讀觀念 <b>＋</b></span>
+        </button>
+        <button class="concept-card" type="button" data-title="不要為了融入群體而失去自己" data-detail="每個人都希望被接納，但過度迎合別人，容易讓自己失去原本的價值觀。真正成熟的人，不會因為別人的眼光就輕易改變原則。寧可選擇少數真正理解自己的人，也不要為了融入群體而委屈自己。" data-image="./images/signpost.jpg">
+          <span class="card-number">2</span><img src="./images/signpost.jpg" alt="日落時分指向不同方向的山徑路標" loading="lazy"><span class="card-title">不要為了融入<br>群體而失去自己</span><span class="card-summary">寧可選擇少數理解<br>自己的人，也不要<br>委屈自己。</span><span class="card-more">閱讀觀念 <b>＋</b></span>
+        </button>
+        <button class="concept-card" type="button" data-title="勇敢面對內心的黑暗" data-detail="榮格提出「陰影」的概念，指的是我們不願面對的恐懼、自卑、嫉妒與憤怒。越是逃避，這些心理力量越可能在不知不覺中影響選擇。真正的強大，不是沒有黑暗，而是有勇氣看見並接納它。" data-image="./images/night-hiker.jpg">
+          <span class="card-number">3</span><img src="./images/night-hiker.jpg" alt="夜色中獨自前行的登山者" loading="lazy"><span class="card-title">勇敢面對<br>內心的黑暗</span><span class="card-summary">接納自己的陰影，<br>才是真正的強大。</span><span class="card-more">閱讀觀念 <b>＋</b></span>
+        </button>
+        <button class="concept-card" type="button" data-title="停止依賴別人的肯定" data-detail="如果一個人的價值完全建立在別人的稱讚上，就容易被外界控制。當別人肯定你，你就快樂；當別人否定你，你就失去信心。真正的自信，是即使沒有人鼓掌，也知道自己正在做有意義的事情。" data-image="./images/zen-stones.jpg">
+          <span class="card-number">4</span><img src="./images/zen-stones.jpg" alt="綠意映照水面的禪意石堆" loading="lazy"><span class="card-title">停止依賴<br>別人的肯定</span><span class="card-summary">真正的自信，<br>是即使沒有人鼓掌，<br>也知道自己有價值。</span><span class="card-more">閱讀觀念 <b>＋</b></span>
+        </button>
+        <button class="concept-card" type="button" data-title="人生的轉變，從內在覺醒開始" data-detail="不要把所有問題都歸咎於環境與別人。當我們開始檢視自己的思考模式、情緒反應與行為習慣，就能逐漸改變人生方向。改變自己，比要求別人改變更有力量。" data-image="./images/seedling.jpg">
+          <span class="card-number">5</span><img src="./images/seedling.jpg" alt="土壤中迎向光線的新芽" loading="lazy"><span class="card-title">人生的轉變，<br>從內在覺醒開始</span><span class="card-summary">改變自己，<br>比要求別人改變<br>更有力量。</span><span class="card-more">閱讀觀念 <b>＋</b></span>
+        </button>
+        <button class="concept-card" type="button" data-title="接受失去，才能迎接新的自己" data-detail="人生有些關係、有些身分、有些習慣，終究需要放下。舊的生活模式結束，不一定代表失敗，也可能是成長的開始。當我們願意放下不適合自己的事物，才能為新的生命階段騰出空間。" data-image="./images/bamboo.jpg">
+          <span class="card-number">6</span><img src="./images/bamboo.jpg" alt="竹林中的新生竹芽" loading="lazy"><span class="card-title">接受失去，<br>才能迎接新生</span><span class="card-summary">放下不適合的，<br>為新的生命階段<br>騰出空間。</span><span class="card-more">閱讀觀念 <b>＋</b></span>
+        </button>
+        <button class="concept-card" type="button" data-title="真正不平凡的人，敢於走自己的路" data-detail="不必急著向別人證明自己，也不必按照社會設定的時間表生活。每個人都有自己的成長速度。只要清楚方向，即使暫時沒有人理解，也要保持信念，持續前進。" data-image="./images/mountain-road.jpg">
+          <span class="card-number">7</span><img src="./images/mountain-road.jpg" alt="蜿蜒穿過山谷的道路" loading="lazy"><span class="card-title">真正不平凡的人，<br>敢於走自己的路</span><span class="card-summary">即使暫時沒人理解，<br>也要堅持信念，<br>持續前進。</span><span class="card-more">閱讀觀念 <b>＋</b></span>
+        </button>
+      </div>
+      <p class="search-empty" id="search-empty" hidden>沒有找到相符的觀念。試試「孤獨」、「陰影」或「堅持」。</p>
+      <div class="concept-controls"><button class="text-button" id="clear-search" type="button" hidden>清除搜尋，顯示全部觀念 <span aria-hidden="true">↗</span></button></div>
+    </section>
+
+    <section class="wisdom" id="wisdom" aria-labelledby="wisdom-heading">
+      <div class="section-heading section-heading-light"><span class="heading-line"></span><h2 id="wisdom-heading">影片帶給我們最重要的人生啟示</h2><span class="heading-line"></span></div>
+      <p class="wisdom-lead">把三個小小的提醒，放進日常生活裡。</p>
+      <div class="wisdom-grid page-width">
+        <article class="wisdom-card wisdom-one">
+          <div class="wisdom-image"><img src="./images/solitary-pier.jpg" alt="日出時靜謐的湖上棧道" loading="lazy"></div>
+          <div class="wisdom-content"><span class="wisdom-number">1</span><h3>享受孤獨</h3><p>學會與自己相處，<br>不再依賴外界填補內心。</p></div>
+        </article>
+        <article class="wisdom-card wisdom-two">
+          <div class="wisdom-image"><img src="./images/night-hiker.jpg" alt="黑暗中仍前行的旅人" loading="lazy"></div>
+          <div class="wisdom-content"><span class="wisdom-number">2</span><h3>接納陰影</h3><p>勇敢面對自己的缺點與恐懼，<br>才能真正成長。</p></div>
+        </article>
+        <article class="wisdom-card wisdom-three">
+          <div class="wisdom-image"><img src="./images/signpost.jpg" alt="前方道路的方向標誌" loading="lazy"></div>
+          <div class="wisdom-content"><span class="wisdom-number">3</span><h3>堅持自我</h3><p>不盲目迎合別人，<br>建立自己的價值觀與方向。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="practice section-paper" id="practice" aria-labelledby="practice-heading">
+      <div class="section-heading"><span class="heading-line"></span><h2 id="practice-heading">人生下半場：五個內在修煉</h2><span class="heading-line"></span></div>
+      <div class="practice-row page-width">
+        <article class="practice-item"><div class="practice-image"><img src="./images/solitary-pier.jpg" alt="" loading="lazy"></div><h3>獨處的能力</h3><p>每天留一點時間<br>給自己。</p></article>
+        <span class="practice-arrow" aria-hidden="true">›</span>
+        <article class="practice-item"><div class="practice-image"><img src="./images/night-hiker.jpg" alt="" loading="lazy"></div><h3>獨立思考的能力</h3><p>不盲從、不迎合。</p></article>
+        <span class="practice-arrow" aria-hidden="true">›</span>
+        <article class="practice-item"><div class="practice-image"><img src="./images/zen-stones.jpg" alt="" loading="lazy"></div><h3>自我接納的能力</h3><p>承認不完美，<br>也願意改善。</p></article>
+        <span class="practice-arrow" aria-hidden="true">›</span>
+        <article class="practice-item"><div class="practice-image"><img src="./images/bamboo.jpg" alt="" loading="lazy"></div><h3>放下的能力</h3><p>不執著於已經不適合<br>的人、事、物。</p></article>
+        <span class="practice-arrow" aria-hidden="true">›</span>
+        <article class="practice-item"><div class="practice-image"><img src="./images/seedling.jpg" alt="" loading="lazy"></div><h3>持續創造的能力</h3><p>不停學習，<br>讓人生保持成長。</p></article>
+      </div>
+    </section>
+
+    <section class="closing-banner" aria-labelledby="closing-heading">
+      <div class="closing-shade"></div>
+      <div class="closing-content page-width">
+        <p class="closing-kicker">寫給正在走自己道路的你</p>
+        <h2 id="closing-heading">人生下半場，不是要向世界證明自己有多麼不平凡，<br>而是<span>終於有勇氣，按照自己真正相信的方式生活。</span></h2>
+        <p class="closing-caption">— 前半生，努力成為別人眼中值得肯定的人；後半生，努力成為自己心中真正認同的人。</p>
+        <a class="button button-gold" href="#practice">開始你的自我旅程 <span aria-hidden="true">›</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell page-width">
+      <a class="brand footer-brand" href="#top" aria-label="心靈成長 Journey 回到首頁"><img class="brand-mark" src="./images/journey-logo.svg" alt="" aria-hidden="true"><span>心靈成長 <b>Journey</b></span></a>
+      <nav class="footer-nav" aria-label="頁尾導覽"><a href="#top">首頁</a><i></i><a href="#concepts">七大觀念</a><i></i><a href="#wisdom">人生啟示</a><i></i><a href="#practice">五個修煉</a><i></i><a href="#quote">經典語錄</a><i></i><a href="#about">關於我們</a></nav>
+      <div class="social-links" aria-label="分享與社群連結">
+        <a href="https://www.youtube.com/results?search_query=%E5%8D%A1%E7%88%BE%E6%A6%AE%E6%A0%BC+%E5%AD%A4%E7%8D%A8+%E8%87%AA%E6%88%91%E8%A6%BA%E9%86%92" target="_blank" rel="noopener noreferrer" aria-label="在 YouTube 搜尋相關影片"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path class="icon-fill-dark" d="m10 9 5 3-5 3z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener noreferrer" aria-label="在 Facebook 分享此頁面" class="facebook-mark" id="facebook-share">f</a>
+        <button type="button" class="share-link" id="copy-link" aria-label="複製此頁面連結"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.8a4 4 0 0 0 5.7 0l3-3a4 4 0 1 0-5.7-5.7l-1.7 1.7M14 10.2a4 4 0 0 0-5.7 0l-3 3A4 4 0 1 0 11 19l1.7-1.7"/></svg></button>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>在孤獨中找回自己，在自己的道路上持續前行。</span><span>Jungian reflections · 心靈成長 Journey</span></div>
+  </footer>
+
+  <button class="back-to-top" type="button" id="back-to-top" aria-label="回到頁面頂端"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6M12 8v12"/></svg></button>
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <form method="dialog" class="dialog-close-wrap"><button class="dialog-close" aria-label="關閉搜尋">×</button></form>
+    <div class="search-dialog-content"><p class="eyebrow">向內探索</p><h2 id="search-title">搜尋七個觀念</h2><label for="concept-search">輸入關鍵字</label><div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="concept-search" type="search" placeholder="試試「孤獨」、「陰影」或「堅持」" autocomplete="off"><button type="button" id="search-clear" aria-label="清除搜尋" hidden>清除</button></div><p class="search-hint" id="search-hint">搜尋會即時篩選下方的七個觀念。</p><a class="search-jump" href="#concepts" id="search-jump">前往七個觀念 <span aria-hidden="true">↗</span></a></div>
+  </dialog>
+
+  <dialog class="concept-dialog" id="concept-dialog" aria-labelledby="detail-title">
+    <form method="dialog" class="dialog-close-wrap"><button class="dialog-close" aria-label="關閉觀念說明">×</button></form>
+    <img class="detail-image" id="detail-image" src="" alt="">
+    <div class="detail-body"><p class="eyebrow">七個重要觀念</p><h2 id="detail-title"></h2><p id="detail-copy"></p><a class="button button-gold" href="#practice" id="detail-continue">回到內在修煉 <span aria-hidden="true">›</span></a></div>
+  </dialog>
+</body>
+</html>

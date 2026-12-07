@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="./images/journey-logo.svg" type="image/svg+xml">
+  <title>Language & Structure: An Interactive Metaphor</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-primary: #1e293b;
+      --text-secondary: #64748b;
+      --accent-harmony: #0284c7;
+      --accent-discord: #64748b;
+      --border-color: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-primary);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      line-height: 1.6;
+    }
+
+    .container {
+      background: var(--card-bg);
+      max-width: 680px;
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border-color);
+      padding: 32px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    .canvas-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #f1f5f9;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    canvas {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .status-badge {
+      margin-top: 12px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: #e2e8f0;
+      color: #475569;
+      transition: all 0.3s ease;
+    }
+
+    .status-badge.harmony {
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+
+    .status-badge.discord {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+    }
+
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    label {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .input-group {
+      display: flex;
+      gap: 10px;
+    }
+
+    input[type="text"] {
+      flex: 1;
+      padding: 10px 14px;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input[type="text"]:focus {
+      border-color: var(--accent-harmony);
+    }
+
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .preset-btn {
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .preset-btn:hover {
+      background: #e2e8f0;
+      color: var(--text-primary);
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-color);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+  </style>
+<link id="journey-inside-nav-unified-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap">
+<style id="journey-inside-nav-unified">
+/* Journey Inside navigation baseline */
+.site-header {
+  font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  color: #fff;
+}
+.site-header * { -webkit-tap-highlight-color: transparent; }
+.site-header a, .site-header button { color: inherit; font-family: inherit; }
+.site-header .brand, .site-header .brand-copy { color: #fbf6eb; }
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  text-decoration: none;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+}
+.site-header .brand-mark {
+  display: block;
+  width: 39px !important;
+  height: 32px !important;
+  flex: 0 0 auto;
+  object-fit: contain;
+  transform: none !important;
+  fill: none;
+  stroke: #f5d880;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+.site-header .brand strong,
+.site-header .brand-copy strong {
+  display: block;
+  color: inherit;
+  font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+.site-header .brand strong span,
+.site-header .brand strong b { letter-spacing: .01em; font-weight: 500; }
+.site-header .brand-copy { display: flex; flex-direction: column; gap: 2px; }
+.site-header .brand small,
+.site-header .brand-copy small {
+  display: block;
+  margin-top: 3px;
+  color: #e4edf4;
+  font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', serif;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+.site-header .primary-nav,
+.site-header .nav-links,
+.site-header .nav-links { font-family: 'Noto Sans TC', sans-serif; }
+.site-header .primary-nav,
+.site-header .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(5px, 1.15vw, 19px);
+  flex: 1;
+  margin-left: auto;
+}
+.site-header .primary-nav .nav-link,
+.site-header .primary-nav a,
+.site-header .nav-links button,
+.site-header .nav-links a,
+.site-header .nav-links .nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px clamp(7px, .95vw, 13px);
+  border-radius: 30px;
+  color: #f5f6f8;
+  background: transparent;
+  font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: normal;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .2s, background .2s, transform .2s;
+}
+.site-header .nav-links button,
+.site-header .nav-links a { font-weight: 600; letter-spacing: normal; }
+.site-header .primary-nav .nav-link:hover,
+.site-header .primary-nav a:hover,
+.site-header .nav-links button:hover,
+.site-header .nav-links a:hover { color: #f7c63d; background: rgba(255,255,255,.12); }
+.site-header .primary-nav .nav-link.active,
+.site-header .primary-nav .nav-link.is-current,
+.site-header .primary-nav a.active,
+.site-header .primary-nav a.is-current,
+.site-header .nav-links button.active,
+.site-header .nav-links a.active,
+.site-header .nav-links .nav-link.active {
+  background: #f7c63d;
+  color: #182039;
+  border-radius: 24px;
+  padding: 9px 24px;
+  font-weight: 600;
+  box-shadow: 0 1px 9px rgba(11,19,29,.16);
+}
+.site-header .icon-button,
+.site-header .mobile-menu,
+.site-header .menu-trigger,
+.site-header .menu-toggle,
+.site-header .search-toggle,
+.site-header .search-trigger {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+.site-header .icon-button:hover,
+.site-header .mobile-menu:hover,
+.site-header .menu-trigger:hover,
+.site-header .menu-toggle:hover,
+.site-header .search-toggle:hover,
+.site-header .search-trigger:hover,
+.site-header [aria-expanded="true"] { color: #f7c63d; background: rgba(255,255,255,.12); }
+.site-header .icon-button svg,
+.site-header .mobile-menu svg,
+.site-header .menu-trigger svg,
+.site-header .menu-toggle svg,
+.site-header .search-toggle svg,
+.site-header .search-trigger svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.site-header .header-actions, .site-header .nav-actions { display: flex; align-items: center; gap: 5px; }
+.site-header .nav-actions { gap: 5px; }
+.site-header :is(a,button):focus-visible, .site-header input:focus-visible { outline: 3px solid #e8b531; outline-offset: 3px; }
+.site-header .mobile-nav,
+.site-header .search-panel { font-family: 'Noto Sans TC', sans-serif; }
+.site-header .mobile-nav a { font-family: 'Noto Sans TC', sans-serif; }
+
+@media (max-width: 900px) {
+  .site-header { gap: 10px; }
+  .site-header .primary-nav, .site-header .nav-links { gap: 4px; }
+  .site-header .primary-nav .nav-link,
+  .site-header .primary-nav a,
+  .site-header .nav-links button,
+  .site-header .nav-links a { padding-inline: 9px; font-size: 13px; }
+  .site-header .primary-nav .nav-link.active,
+  .site-header .nav-links button.active { padding-inline: 14px; }
+}
+@media (max-width: 680px) {
+  .site-header { height: 64px; min-height: 64px; padding-inline: 16px; }
+  .site-header .brand { min-width: 0; }
+  .site-header .brand strong, .site-header .brand-copy strong { font-size: 14px; }
+  .site-header .brand small, .site-header .brand-copy small { display: none; }
+  .site-header .brand-mark { width: 31px !important; height: 24px !important; }
+  .site-header .mobile-menu, .site-header .menu-trigger, .site-header .menu-toggle { display: grid; }
+}
+@media (max-width: 420px) { .site-header .header-actions, .site-header .nav-actions { margin-left: auto; } }
+
+/* Shared responsive navigation overrides */
+@media (max-width: 800px) {
+  .site-header .primary-nav { display: none; }
+  .site-header .primary-nav.is-open { display: flex; }
+  .site-header .mobile-menu, .site-header .menu-trigger, .site-header .menu-toggle { display: grid; }
+}
+@media (max-width: 680px) {
+  .site-header .nav-links { display: none; }
+  .site-header .nav-links.open, .site-header .nav-links.is-open { display: flex; }
+}
+</style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>語言與結構：數位隱喻實驗 (Language & Structure)</h1>
+      <p class="subtitle">
+        靈感源自《水知道答案》的哲學思考：我們的語言、意念與程式碼命名，如何塑造系統與人際的結構。
+      </p>
+    </header>
+
+    <div class="canvas-wrapper">
+      <canvas id="crystalCanvas" width="320" height="320"></canvas>
+      <div id="statusBadge" class="status-badge">等待輸入語言...</div>
+    </div>
+
+    <div class="controls">
+      <label for="messageInput">輸入一句話或關鍵字（支持中英文）：</label>
+      <div class="input-group">
+        <input
+          type="text"
+          id="messageInput"
+          placeholder="例如：感謝團隊的支持、愛與包容、討厭、混亂..."
+          autocomplete="off"
+        >
+      </div>
+
+      <div class="presets">
+        <button class="preset-btn" data-text="感謝與包容">「感謝與包容」</button>
+        <button class="preset-btn" data-text="善語與鼓勵">「善語與鼓勵」</button>
+        <button class="preset-btn" data-text="Clean & Constructive">「Clean & Constructive」</button>
+        <button class="preset-btn" data-text="抱怨與批評">「抱怨與批評」</button>
+        <button class="preset-btn" data-text="討厭、混亂">「討厭、混亂」</button>
+      </div>
+    </div>
+
+    <footer>
+      <strong>註記（科學與哲學的界線）：</strong>
+      此互動模型僅作為溝通與軟體工程文化的視覺隱喻，旨在探討「正向語言與清晰結構」對團隊與心理狀態的正面影響，並非物理水分子的科學模擬。
+    </footer>
+  </div>
+
+  <script>
+    class CrystalMetaphorVisualizer {
+      constructor(canvasId, badgeId) {
+        this.canvas = document.getElementById(canvasId);
+        this.ctx = this.canvas.getContext('2d');
+        this.badge = document.getElementById(badgeId);
+
+        // Keywords representing constructive vs. destructive communication
+        this.positiveTerms = [
+          '愛', '感謝', '謝謝', '包容', '鼓勵', '善語', '善念', '和平', '理解', '支持', '美好',
+          'love', 'thank', 'gratitude', 'kind', 'support', 'clean', 'clear', 'harmony', 'peace', 'constructive'
+        ];
+        this.negativeTerms = [
+          '討厭', '愚蠢', '混蛋', '抱怨', '批評', '憤怒', '仇恨', '冷漠', '混亂', '糟糕',
+          'hate', 'stupid', 'angry', 'blame', 'toxic', 'mess', 'bad', 'ugly', 'chaos'
+        ];
+
+        this.render('感謝與包容'); // Initial default state
+      }
+
+      evaluateSentiment(text) {
+        const cleanText = text.trim().toLowerCase();
+        if (!cleanText) return 'neutral';
+
+        let score = 0;
+        this.positiveTerms.forEach(term => {
+          if (cleanText.includes(term)) score += 1;
+        });
+        this.negativeTerms.forEach(term => {
+          if (cleanText.includes(term)) score -= 1;
+        });
+
+        if (score > 0) return 'harmony';
+        if (score < 0) return 'discord';
+        return 'neutral';
+      }
+
+      render(text) {
+        const state = this.evaluateSentiment(text);
+        const { width, height } = this.canvas;
+
+        this.ctx.clearRect(0, 0, width, height);
+        this.ctx.save();
+        this.ctx.translate(width / 2, height / 2);
+
+        if (state === 'harmony') {
+          this.drawSymmetricalCrystal(text.length);
+          this.updateBadge('結構狀態：對稱與和諧（正向語言與清晰意念）', 'harmony');
+        } else if (state === 'discord') {
+          this.drawFragmentedStructure(text.length);
+          this.updateBadge('結構狀態：不規則與離散（負面情緒與混亂輸入）', 'discord');
+        } else {
+          this.drawNeutralState();
+          this.updateBadge('結構狀態：平靜待機（輸入正向或負面詞彙以觀察變化）', '');
+        }
+
+        this.ctx.restore();
+      }
+
+      updateBadge(label, className) {
+        this.badge.textContent = label;
+        this.badge.className = 'status-badge ' + className;
+      }
+
+      drawSymmetricalCrystal(seed) {
+        const branches = 6; // Hexagonal symmetry
+        const radius = Math.min(125, 80 + seed * 3);
+
+        this.ctx.strokeStyle = '#0284c7';
+        this.ctx.lineWidth = 2;
+        this.ctx.lineCap = 'round';
+
+        for (let i = 0; i < branches; i++) {
+          this.ctx.rotate((Math.PI * 2) / branches);
+
+          // Main axis
+          this.ctx.beginPath();
+          this.ctx.moveTo(0, 0);
+          this.ctx.lineTo(0, -radius);
+          this.ctx.stroke();
+
+          // Inner crystalline ribs
+          for (let step = 0.35; step <= 0.85; step += 0.25) {
+            const y = -radius * step;
+            const span = (1 - step) * 45;
+
+            this.ctx.beginPath();
+            this.ctx.moveTo(0, y);
+            this.ctx.lineTo(span, y - span * 0.8);
+            this.ctx.moveTo(0, y);
+            this.ctx.lineTo(-span, y - span * 0.8);
+            this.ctx.stroke();
+          }
+        }
+
+        // Core hexagon
+        this.ctx.beginPath();
+        for (let i = 0; i < 6; i++) {
+          const angle = (Math.PI / 3) * i;
+          const x = Math.cos(angle) * 18;
+          const y = Math.sin(angle) * 18;
+          if (i === 0) this.ctx.moveTo(x, y);
+          else this.ctx.lineTo(x, y);
+        }
+        this.ctx.closePath();
+        this.ctx.stroke();
+      }
+
+      drawFragmentedStructure(seed) {
+        this.ctx.strokeStyle = '#64748b';
+        this.ctx.lineWidth = 1.5;
+
+        const segments = 18;
+        this.ctx.beginPath();
+        for (let i = 0; i < segments; i++) {
+          // Pseudo-random deterministic angle based on index and text length
+          const angle = (i * 1.7 + seed) % (Math.PI * 2);
+          const dist = 25 + ((i * 29 + seed * 13) % 85);
+          const x = Math.cos(angle) * dist;
+          const y = Math.sin(angle) * dist;
+
+          if (i === 0) this.ctx.moveTo(x, y);
+          else this.ctx.lineTo(x, y);
+        }
+        this.ctx.closePath();
+        this.ctx.stroke();
+      }
+
+      drawNeutralState() {
+        this.ctx.strokeStyle = '#94a3b8';
+        this.ctx.lineWidth = 1.5;
+        this.ctx.setLineDash([4, 4]);
+        this.ctx.beginPath();
+        this.ctx.arc(0, 0, 60, 0, Math.PI * 2);
+        this.ctx.stroke();
+        this.ctx.setLineDash([]);
+      }
+    }
+
+    // Initialize application
+    document.addEventListener('DOMContentLoaded', () => {
+      const visualizer = new CrystalMetaphorVisualizer('crystalCanvas', 'statusBadge');
+      const input = document.getElementById('messageInput');
+      const presetButtons = document.querySelectorAll('.preset-btn');
+
+      // Set default input value
+      input.value = '感謝與包容';
+
+      input.addEventListener('input', (e) => {
+        visualizer.render(e.target.value);
+      });
+
+      presetButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const text = btn.getAttribute('data-text');
+          input.value = text;
+          visualizer.render(text);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

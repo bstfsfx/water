@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>心靈成長 Journey｜心靈語錄與重生指南</title>
+    <link>/</link>
+    <description>探索內在、接納自己，迎向更完整的人生。</description>
+    <language>zh-Hant</language>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>七個重要觀念：讓你從過去中解脫，迎向新生</title>
+      <link>/#concepts</link>
+      <description>從放下舊有模式、面對內心陰影到完成自我蛻變，開始一段全新的旅程。</description>
+      <guid isPermaLink="false">journey:seven-reflections</guid>
+    </item>
+    <item>
+      <title>給新的自己：重新選擇的三大人生啟示</title>
+      <link>/#insights</link>
+      <description>放下過去、接納自己、重新選擇，留一點空間給新的可能。</description>
+      <guid isPermaLink="false">journey:three-insights</guid>
+    </item>
+  </channel>
+</rss>

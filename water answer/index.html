@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#eff8ff" />
+    <meta
+      name="description"
+      content="一滴水，映照世界；一念心，改變人生。走進《水知道答案》，從語言、意識與感恩重新觀看生活。"
+    />
+    <title>水知道答案｜水真的有記憶嗎？</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%230c5187' d='M32 3C23 18 11 29 11 41a21 21 0 0 0 42 0C53 29 41 18 32 3zm0 49a11 11 0 0 1-11-11c0-6 6-14 11-22 5 8 11 16 11 22a11 11 0 0 1-11 11z'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/script.js" defer></script>
+  <link id="journey-inside-nav-unified-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap">
+<style id="journey-inside-nav-unified">
+/* Journey Inside navigation baseline */
+.site-header {
+  font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  color: #fff;
+}
+.site-header * { -webkit-tap-highlight-color: transparent; }
+.site-header a, .site-header button { color: inherit; font-family: inherit; }
+.site-header .brand, .site-header .brand-copy { color: #fbf6eb; }
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  text-decoration: none;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+}
+.site-header .brand-mark {
+  display: block;
+  width: 39px !important;
+  height: 32px !important;
+  flex: 0 0 auto;
+  object-fit: contain;
+  transform: none !important;
+  fill: none;
+  stroke: #f5d880;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+.site-header .brand strong,
+.site-header .brand-copy strong {
+  display: block;
+  color: inherit;
+  font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+.site-header .brand strong span,
+.site-header .brand strong b { letter-spacing: .01em; font-weight: 500; }
+.site-header .brand-copy { display: flex; flex-direction: column; gap: 2px; }
+.site-header .brand small,
+.site-header .brand-copy small {
+  display: block;
+  margin-top: 3px;
+  color: #e4edf4;
+  font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', serif;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+.site-header .primary-nav,
+.site-header .nav-links,
+.site-header .nav-links { font-family: 'Noto Sans TC', sans-serif; }
+.site-header .primary-nav,
+.site-header .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(5px, 1.15vw, 19px);
+  flex: 1;
+  margin-left: auto;
+}
+.site-header .primary-nav .nav-link,
+.site-header .primary-nav a,
+.site-header .nav-links button,
+.site-header .nav-links a,
+.site-header .nav-links .nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px clamp(7px, .95vw, 13px);
+  border-radius: 30px;
+  color: #f5f6f8;
+  background: transparent;
+  font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: normal;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .2s, background .2s, transform .2s;
+}
+.site-header .nav-links button,
+.site-header .nav-links a { font-weight: 600; letter-spacing: normal; }
+.site-header .primary-nav .nav-link:hover,
+.site-header .primary-nav a:hover,
+.site-header .nav-links button:hover,
+.site-header .nav-links a:hover { color: #f7c63d; background: rgba(255,255,255,.12); }
+.site-header .primary-nav .nav-link.active,
+.site-header .primary-nav .nav-link.is-current,
+.site-header .primary-nav a.active,
+.site-header .primary-nav a.is-current,
+.site-header .nav-links button.active,
+.site-header .nav-links a.active,
+.site-header .nav-links .nav-link.active {
+  background: #f7c63d;
+  color: #182039;
+  border-radius: 24px;
+  padding: 9px 24px;
+  font-weight: 600;
+  box-shadow: 0 1px 9px rgba(11,19,29,.16);
+}
+.site-header .icon-button,
+.site-header .mobile-menu,
+.site-header .menu-trigger,
+.site-header .menu-toggle,
+.site-header .search-toggle,
+.site-header .search-trigger {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+.site-header .icon-button:hover,
+.site-header .mobile-menu:hover,
+.site-header .menu-trigger:hover,
+.site-header .menu-toggle:hover,
+.site-header .search-toggle:hover,
+.site-header .search-trigger:hover,
+.site-header [aria-expanded="true"] { color: #f7c63d; background: rgba(255,255,255,.12); }
+.site-header .icon-button svg,
+.site-header .mobile-menu svg,
+.site-header .menu-trigger svg,
+.site-header .menu-toggle svg,
+.site-header .search-toggle svg,
+.site-header .search-trigger svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.site-header .header-actions, .site-header .nav-actions { display: flex; align-items: center; gap: 5px; }
+.site-header .nav-actions { gap: 5px; }
+.site-header :is(a,button):focus-visible, .site-header input:focus-visible { outline: 3px solid #e8b531; outline-offset: 3px; }
+.site-header .mobile-nav,
+.site-header .search-panel { font-family: 'Noto Sans TC', sans-serif; }
+.site-header .mobile-nav a { font-family: 'Noto Sans TC', sans-serif; }
+
+@media (max-width: 900px) {
+  .site-header { gap: 10px; }
+  .site-header .primary-nav, .site-header .nav-links { gap: 4px; }
+  .site-header .primary-nav .nav-link,
+  .site-header .primary-nav a,
+  .site-header .nav-links button,
+  .site-header .nav-links a { padding-inline: 9px; font-size: 13px; }
+  .site-header .primary-nav .nav-link.active,
+  .site-header .nav-links button.active { padding-inline: 14px; }
+}
+@media (max-width: 680px) {
+  .site-header { height: 64px; min-height: 64px; padding-inline: 16px; }
+  .site-header .brand { min-width: 0; }
+  .site-header .brand strong, .site-header .brand-copy strong { font-size: 14px; }
+  .site-header .brand small, .site-header .brand-copy small { display: none; }
+  .site-header .brand-mark { width: 31px !important; height: 24px !important; }
+  .site-header .mobile-menu, .site-header .menu-trigger, .site-header .menu-toggle { display: grid; }
+}
+@media (max-width: 420px) { .site-header .header-actions, .site-header .nav-actions { margin-left: auto; } }
+
+/* Shared responsive navigation overrides */
+@media (max-width: 800px) {
+  .site-header .primary-nav { display: none; }
+  .site-header .primary-nav.is-open { display: flex; }
+  .site-header .mobile-menu, .site-header .menu-trigger, .site-header .menu-toggle { display: grid; }
+}
+@media (max-width: 680px) {
+  .site-header .nav-links { display: none; }
+  .site-header .nav-links.open, .site-header .nav-links.is-open { display: flex; }
+}
+</style>
+</head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="水知道答案首頁">
+        <img class="brand-mark" src="./images/journey-logo.svg" alt="" aria-hidden="true">
+        <span class="brand-copy"
+          ><strong>水知道答案</strong
+          ><small>The Water Knows the Answer</small></span
+        >
+      </a>
+      <button
+        class="menu-toggle"
+        aria-label="開啟導覽選單"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="主要導覽">
+        <a class="nav-link is-current" href="#top"
+          ><span class="home-icon" aria-hidden="true">⌂</span>首頁</a
+        >
+        <a class="nav-link" href="#insights">六大觀點</a>
+        <a class="nav-link" href="#insights">科學與哲學</a>
+        <a class="nav-link" href="#practice">人生啟示</a>
+        <a class="nav-link" href="#practice">實踐行動</a>
+      </nav>
+      <a class="header-cta" href="#practice"
+        ><span aria-hidden="true">♥</span> 讓愛流動</a
+      >
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">《水知道答案》深度解讀</p>
+          <h1 id="hero-title">
+            水真的有記憶嗎？<br /><em>語言</em>與意識如何影響生命？
+          </h1>
+          <p class="hero-tagline">一滴水，映照世界；<br />一念心，改變人生。</p>
+          <span class="hero-swish" aria-hidden="true"></span>
+        </div>
+        <div class="hero-caption">
+          <span class="caption-dot"></span> 從一滴水，看見心念的力量
+        </div>
+      </section>
+
+      <section id="insights" class="insights" aria-label="水知道答案的六大觀點">
+        <article class="insight-card card-memory">
+          <img
+            class="card-image"
+            src="/images/snowflake-memory.jpg"
+            alt="在水晶般的冰藍光影中綻放的雪花結晶"
+          />
+          <div class="card-content">
+            <h2><span class="number">1</span>水真的有記憶嗎？</h2>
+            <p>
+              江本勝透過水結晶攝影實驗，發現自然水能形成美麗、對稱的六角形結晶，而受污染的水則呈現不規則形態。
+            </p>
+            <p>他提出：水可能具有記憶與傳遞資訊的能力。</p>
+          </div>
+          <span class="card-note">純淨的水，<br />綻放美麗的結晶</span>
+        </article>
+
+        <article class="insight-card card-language">
+          <img
+            class="card-image"
+            src="/images/snowflake-words.jpg"
+            alt="冰藍背景中細緻的雪花結晶"
+          />
+          <div class="card-content">
+            <h2><span class="number">2</span>語言具有不可忽視的力量</h2>
+            <p>
+              實驗中，貼上不同文字，如「愛、感謝、謝謝」與「討厭、愚蠢、混蛋」，發現正面文字呈現較美麗的結晶，負面文字則較不規則。
+            </p>
+            <p class="callout">
+              語言不只是溝通工具，也會影響我們的情緒與人生。
+            </p>
+          </div>
+        </article>
+
+        <article class="insight-card card-music">
+          <img
+            class="card-image"
+            src="/images/music-crystal.jpg"
+            alt="音符與冰晶交織的藍色音樂意象"
+          />
+          <div class="card-content">
+            <h2><span class="number">3</span>音樂與意識可能影響生命狀態</h2>
+            <p>
+              古典音樂與和諧旋律，呈現較美麗的結晶；而吵雜音樂則呈現不規則結晶。
+            </p>
+            <p>我們每天接觸的聲音、環境與思想，都可能影響身心狀態。</p>
+          </div>
+        </article>
+
+        <article class="insight-card card-heart">
+          <img
+            class="card-image"
+            src="/images/heart-water.jpg"
+            alt="暖色日光下由水滴映現的心形光芒"
+          />
+          <div class="card-content">
+            <h2><span class="number">4</span>愛與感恩是生命的重要力量</h2>
+            <p>
+              作者認為，感恩能帶來正向能量，仇恨、憤怒與冷漠則會產生負面影響。
+            </p>
+            <p>當我們願意感謝生活、善待別人，便能讓內在更平和，周遭更和諧。</p>
+          </div>
+        </article>
+
+        <article class="insight-card card-meditation">
+          <img
+            class="card-image"
+            src="/images/meditation.jpg"
+            alt="一個人在日出海邊靜心冥想"
+          />
+          <div class="card-content">
+            <h2><span class="number">5</span>從水的啟示走向自我覺醒</h2>
+            <p>
+              這本書提醒我們：不要只問水是否有記憶，而是要思考自己的思想與言語，是否正在塑造人生。
+            </p>
+            <p>改變外在世界之前，應該先學會管理自己的內心。</p>
+          </div>
+        </article>
+
+        <article class="insight-card card-science">
+          <img
+            class="card-image"
+            src="/images/science-lab.jpg"
+            alt="顯微鏡、實驗器材與研究用水樣本"
+          />
+          <div class="card-content">
+            <h2><span class="number">6</span>科學與人生哲學應該分開看待</h2>
+            <p>
+              目前水結晶實驗尚未獲得充分、可確證的科學驗證，水能否記錄人類語言及意識，仍無確立的證據。
+            </p>
+            <p>我們可以欣賞書中的人生哲學，但不應將其視為已證實的科學事實。</p>
+          </div>
+        </article>
+      </section>
+
+      <section id="practice" class="takeaway" aria-labelledby="takeaway-title">
+        <div class="takeaway-backdrop" aria-hidden="true"></div>
+        <div class="takeaway-copy">
+          <h2 id="takeaway-title">
+            <span class="number number-gold">7</span
+            >影片帶給我們最重要的人生啟示
+          </h2>
+          <p>
+            《水知道答案》真正值得帶走的，是它提醒我們重新檢視自己的思想、語言與行為。
+          </p>
+          <p>
+            人生就像一面鏡子，<br />你用什麼樣的心態看待世界，往往就會創造出什麼樣的生活。
+          </p>
+        </div>
+        <div class="daily-card">
+          <h3><span>—</span> 每天試著做到三件事 <span>—</span></h3>
+          <div class="daily-list">
+            <div class="daily-item daily-love">
+              <span class="daily-icon" aria-hidden="true">♥</span
+              ><strong>善語</strong>
+              <p>少一點批評，<br />多一點鼓勵</p>
+            </div>
+            <div class="daily-item daily-kind">
+              <span class="daily-icon" aria-hidden="true">❧</span
+              ><strong>善念</strong>
+              <p>少一點埋怨，<br />多一點包容</p>
+            </div>
+            <div class="daily-item daily-thanks">
+              <span class="daily-icon" aria-hidden="true">☼</span
+              ><strong>感恩</strong>
+              <p>珍惜所擁有的一切，<br />感謝每一次相遇</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing" aria-label="改變從自己的念頭開始">
+        <img
+          class="closing-image closing-left"
+          src="/images/sunrise-lake.jpg"
+          alt=""
+        />
+        <img
+          class="closing-image closing-right"
+          src="/images/zen-stones.jpg"
+          alt=""
+        />
+        <blockquote>
+          <p>
+            「改變人生，不一定要從改變世界開始，<br />而是從改變自己的念頭開始。」
+          </p>
+          <span class="closing-line" aria-hidden="true"></span>
+          <footer>
+            當一個人懂得愛自己、感恩生活、善待他人，<br />他就已經走在自我成長與人生覺醒的道路上。
+          </footer>
+        </blockquote>
+        <p class="closing-side-note">一念之間，<br />讓世界更美好…</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#top"
+        ><svg viewBox="0 0 48 60" aria-hidden="true">
+          <path d="M24 3C18 15 5 27 5 39a19 19 0 0 0 38 0C43 27 30 15 24 3Z" />
+          <path
+            d="M24 18c-5 9-11 15-11 22a11 11 0 0 0 22 0c0-7-6-13-11-22Z"
+          /></svg
+        ><strong>水知道答案</strong></a
+      >
+      <span class="footer-divider" aria-hidden="true"></span>
+      <p>探索生命的奧秘・喚醒內在的力量</p>
+      <div class="footer-actions">
+        <a
+          href="https://www.youtube.com/"
+          aria-label="YouTube"
+          target="_blank"
+          rel="noreferrer"
+          ><span aria-hidden="true">▶</span></a
+        >
+        <a
+          href="https://www.facebook.com/"
+          aria-label="Facebook"
+          target="_blank"
+          rel="noreferrer"
+          ><span aria-hidden="true">f</span></a
+        >
+        <a href="#practice" aria-label="LINE"
+          ><span aria-hidden="true">LINE</span></a
+        >
+        <button class="share-button" type="button" aria-label="分享這篇文章">
+          分享這篇文章 <span aria-hidden="true">↗</span>
+        </button>
+      </div>
+      <span class="share-feedback" role="status" aria-live="polite"></span>
+    </footer>
+  </body>
+</html>

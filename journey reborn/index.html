@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102841">
+  <meta name="description" content="心靈成長 Journey：循著卡爾・榮格的智慧，放下過去、接納自己，勇敢迎向重生。">
+  <title>心靈成長 Journey｜放下過去，迎向新生</title>
+  <link rel="icon" href="./images/jung-portrait.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+<link id="journey-inside-nav-unified-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap">
+<style id="journey-inside-nav-unified">
+/* Journey Inside navigation baseline */
+.site-header {
+  font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  color: #fff;
+}
+.site-header * { -webkit-tap-highlight-color: transparent; }
+.site-header a, .site-header button { color: inherit; font-family: inherit; }
+.site-header .brand, .site-header .brand-copy { color: #fbf6eb; }
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  text-decoration: none;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+}
+.site-header .brand-mark {
+  display: block;
+  width: 39px !important;
+  height: 32px !important;
+  flex: 0 0 auto;
+  object-fit: contain;
+  transform: none !important;
+  fill: none;
+  stroke: #f5d880;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+.site-header .brand strong,
+.site-header .brand-copy strong {
+  display: block;
+  color: inherit;
+  font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+.site-header .brand strong span,
+.site-header .brand strong b { letter-spacing: .01em; font-weight: 500; }
+.site-header .brand-copy { display: flex; flex-direction: column; gap: 2px; }
+.site-header .brand small,
+.site-header .brand-copy small {
+  display: block;
+  margin-top: 3px;
+  color: #e4edf4;
+  font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', serif;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+.site-header .primary-nav,
+.site-header .nav-links,
+.site-header .nav-links { font-family: 'Noto Sans TC', sans-serif; }
+.site-header .primary-nav,
+.site-header .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(5px, 1.15vw, 19px);
+  flex: 1;
+  margin-left: auto;
+}
+.site-header .primary-nav .nav-link,
+.site-header .primary-nav a,
+.site-header .nav-links button,
+.site-header .nav-links a,
+.site-header .nav-links .nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px clamp(7px, .95vw, 13px);
+  border-radius: 30px;
+  color: #f5f6f8;
+  background: transparent;
+  font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: normal;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .2s, background .2s, transform .2s;
+}
+.site-header .nav-links button,
+.site-header .nav-links a { font-weight: 600; letter-spacing: normal; }
+.site-header .primary-nav .nav-link:hover,
+.site-header .primary-nav a:hover,
+.site-header .nav-links button:hover,
+.site-header .nav-links a:hover { color: #f7c63d; background: rgba(255,255,255,.12); }
+.site-header .primary-nav .nav-link.active,
+.site-header .primary-nav .nav-link.is-current,
+.site-header .primary-nav a.active,
+.site-header .primary-nav a.is-current,
+.site-header .nav-links button.active,
+.site-header .nav-links a.active,
+.site-header .nav-links .nav-link.active {
+  background: #f7c63d;
+  color: #182039;
+  border-radius: 24px;
+  padding: 9px 24px;
+  font-weight: 600;
+  box-shadow: 0 1px 9px rgba(11,19,29,.16);
+}
+.site-header .icon-button,
+.site-header .mobile-menu,
+.site-header .menu-trigger,
+.site-header .menu-toggle,
+.site-header .search-toggle,
+.site-header .search-trigger {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+.site-header .icon-button:hover,
+.site-header .mobile-menu:hover,
+.site-header .menu-trigger:hover,
+.site-header .menu-toggle:hover,
+.site-header .search-toggle:hover,
+.site-header .search-trigger:hover,
+.site-header [aria-expanded="true"] { color: #f7c63d; background: rgba(255,255,255,.12); }
+.site-header .icon-button svg,
+.site-header .mobile-menu svg,
+.site-header .menu-trigger svg,
+.site-header .menu-toggle svg,
+.site-header .search-toggle svg,
+.site-header .search-trigger svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.site-header .header-actions, .site-header .nav-actions { display: flex; align-items: center; gap: 5px; }
+.site-header .nav-actions { gap: 5px; }
+.site-header :is(a,button):focus-visible, .site-header input:focus-visible { outline: 3px solid #e8b531; outline-offset: 3px; }
+.site-header .mobile-nav,
+.site-header .search-panel { font-family: 'Noto Sans TC', sans-serif; }
+.site-header .mobile-nav a { font-family: 'Noto Sans TC', sans-serif; }
+
+@media (max-width: 900px) {
+  .site-header { gap: 10px; }
+  .site-header .primary-nav, .site-header .nav-links { gap: 4px; }
+  .site-header .primary-nav .nav-link,
+  .site-header .primary-nav a,
+  .site-header .nav-links button,
+  .site-header .nav-links a { padding-inline: 9px; font-size: 13px; }
+  .site-header .primary-nav .nav-link.active,
+  .site-header .nav-links button.active { padding-inline: 14px; }
+}
+@media (max-width: 680px) {
+  .site-header { height: 64px; min-height: 64px; padding-inline: 16px; }
+  .site-header .brand { min-width: 0; }
+  .site-header .brand strong, .site-header .brand-copy strong { font-size: 14px; }
+  .site-header .brand small, .site-header .brand-copy small { display: none; }
+  .site-header .brand-mark { width: 31px !important; height: 24px !important; }
+  .site-header .mobile-menu, .site-header .menu-trigger, .site-header .menu-toggle { display: grid; }
+}
+@media (max-width: 420px) { .site-header .header-actions, .site-header .nav-actions { margin-left: auto; } }
+
+/* Shared responsive navigation overrides */
+@media (max-width: 800px) {
+  .site-header .primary-nav { display: none; }
+  .site-header .primary-nav.is-open { display: flex; }
+  .site-header .mobile-menu, .site-header .menu-trigger, .site-header .menu-toggle { display: grid; }
+}
+@media (max-width: 680px) {
+  .site-header .nav-links { display: none; }
+  .site-header .nav-links.open, .site-header .nav-links.is-open { display: flex; }
+}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header" id="home">
+    <a class="brand" href="#home" aria-label="心靈成長 Journey 首頁">
+      <img class="brand-mark" src="./images/journey-logo.svg" alt="" aria-hidden="true">
+      <span class="brand-copy"><strong>心靈成長 <span>Journey</span></strong><small>探索內在・重啟人生</small></span>
+    </a>
+
+    <button class="icon-button menu-toggle" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="primary-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="主要導覽">
+      <a class="nav-link active" href="#home">首頁</a>
+      <a class="nav-link" href="#concepts">七大觀念</a>
+      <a class="nav-link" href="#insights">人生啟示</a>
+      <a class="nav-link" href="#guide">重生指南</a>
+      <a class="nav-link" href="#quotes">心靈語錄</a>
+      <a class="nav-link" href="#about">關於我們</a>
+    </nav>
+    <button class="icon-button search-toggle" type="button" aria-label="搜尋內容" aria-expanded="false" aria-controls="search-panel">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"/><path d="m16 16 5 5"/></svg>
+    </button>
+    <form class="search-panel" id="search-panel" role="search" hidden>
+      <label for="site-search">搜尋心靈成長主題</label>
+      <div class="search-row"><input id="site-search" name="q" type="search" placeholder="試試「放下」或「接納自己」" autocomplete="off"><button type="submit">搜尋</button></div>
+      <p class="search-hint" aria-live="polite">輸入關鍵字，找回想閱讀的段落。</p>
+      <ul class="search-results" id="search-results" aria-label="搜尋結果"></ul>
+    </form>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="hero-kicker"><span class="kicker-line"></span> 一段重新認識自己的旅程</p>
+        <h1 id="hero-title">殺死過去的自己，<br>你才能<span>真正重生</span></h1>
+        <p class="hero-subtitle"><span></span> 卡爾・榮格：放下過去，告別舊的自我，迎接全新人生</p>
+        <button class="button button-gold hero-cta" type="button" data-action="watch">
+          <span class="play-icon" aria-hidden="true">▶</span>觀看影片<span class="button-arrow" aria-hidden="true">›</span>
+        </button>
+      </div>
+      <a class="hero-note" href="#guide" aria-label="閱讀放下執念，迎向新生的重生指南">放下執念，<br>迎向新生<span>↙</span></a>
+      <a class="scroll-cue" href="#quotes" aria-label="向下探索"><span></span>向下探索</a>
+    </section>
+
+    <section class="intro-band" aria-label="心靈語錄與關於榮格">
+      <div class="jung-portrait" aria-hidden="true"><img src="./images/jung-portrait.jpg" alt="" loading="lazy"></div>
+      <article class="quote-card" id="quotes">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote>你無法改寫過去，<br>但可以決定如何面對過去。</blockquote>
+        <p class="quote-credit"><span></span> 卡爾・榮格 <em>Carl Jung</em></p>
+      </article>
+      <article class="about-card" id="about">
+        <p class="section-eyebrow">從陰影裡，走向更完整的自己</p>
+        <h2>關於榮格與自我重生</h2>
+        <p>榮格認為，真正的重生，來自於直面內心的陰影，並接納不完美的自己，在覺察與整合中，活出更完整的人生。</p>
+        <button class="button button-outline" type="button" data-action="about">深入了解<span aria-hidden="true">›</span></button>
+      </article>
+    </section>
+
+    <section class="concept-section" id="concepts" aria-labelledby="concept-heading">
+      <div class="section-heading">
+        <span class="heading-rule" aria-hidden="true"></span>
+        <div><p class="section-eyebrow">THE SEVEN REFLECTIONS</p><h2 id="concept-heading">七個重要觀念：讓你從過去中解脫，迎向新生</h2></div>
+        <span class="heading-rule" aria-hidden="true"></span>
+      </div>
+      <div class="concept-grid" id="concept-grid">
+        <button class="concept-card" type="button" data-concept="0" aria-label="閱讀觀念一：殺死過去的自己，不是忘記過去">
+          <span class="card-number">1</span><img src="./images/concept-release-clean.jpg" alt="破開的鎖鏈迎向晨光" loading="lazy"><span class="concept-copy"><strong>殺死過去的自己<br>不是忘記過去</strong><small>停止讓過去的經驗<br>決定現在的生活。</small><span class="card-read">讀一讀 <b>↗</b></span></span>
+        </button>
+        <button class="concept-card" type="button" data-concept="1" aria-label="閱讀觀念二：放下舊有的思考模式">
+          <span class="card-number">2</span><img src="./images/concept-mindset-clean.jpg" alt="日出中的方向指標" loading="lazy"><span class="concept-copy"><strong>放下舊有的<br>思考模式</strong><small>不再讓昨天的恐懼<br>控制今天的選擇。</small><span class="card-read">讀一讀 <b>↗</b></span></span>
+        </button>
+        <button class="concept-card" type="button" data-concept="2" aria-label="閱讀觀念三：勇敢面對內心的陰影">
+          <span class="card-number">3</span><img src="./images/concept-shadow-clean.jpg" alt="日光下的人與自己的影子" loading="lazy"><span class="concept-copy"><strong>勇敢面對<br>內心的陰影</strong><small>接納自己的缺點，<br>才能真正成長。</small><span class="card-read">讀一讀 <b>↗</b></span></span>
+        </button>
+        <button class="concept-card" type="button" data-concept="3" aria-label="閱讀觀念四：不要再用別人的眼光定義自己">
+          <span class="card-number">4</span><img src="./images/concept-authenticity-clean.jpg" alt="卸下角色的白色面具" loading="lazy"><span class="concept-copy"><strong>不要再用別人的<br>眼光定義自己</strong><small>找回真實的自己，<br>活出自己的價值。</small><span class="card-read">讀一讀 <b>↗</b></span></span>
+        </button>
+        <button class="concept-card" type="button" data-concept="4" aria-label="閱讀觀念五：接受失去，是重生的開始">
+          <span class="card-number">5</span><img src="./images/concept-acceptance-clean.jpg" alt="從枯土中發芽的新苗" loading="lazy"><span class="concept-copy"><strong>接受失去，<br>是重生的開始</strong><small>告別不適合的過去，<br>創造新的空間。</small><span class="card-read">讀一讀 <b>↗</b></span></span>
+        </button>
+        <button class="concept-card" type="button" data-concept="5" aria-label="閱讀觀念六：從自我覺察開始改變命運">
+          <span class="card-number">6</span><img src="./images/concept-awareness-clean.jpg" alt="藍色光芒中的大腦意象" loading="lazy"><span class="concept-copy"><strong>從自我覺察<br>開始改變命運</strong><small>了解自己的內心，<br>才能改變行為模式。</small><span class="card-read">讀一讀 <b>↗</b></span></span>
+        </button>
+        <button class="concept-card" type="button" data-concept="6" aria-label="閱讀觀念七：完成自我蛻變，迎接全新人生">
+          <span class="card-number">7</span><img src="./images/concept-transformation-clean.jpg" alt="花朵上展翅的蝴蝶" loading="lazy"><span class="concept-copy"><strong>完成自我蛻變，<br>迎接全新人生</strong><small>活出更真實、<br>更有價值的自己。</small><span class="card-read">讀一讀 <b>↗</b></span></span>
+        </button>
+      </div>
+      <p class="concept-footnote"><span></span> 點選任一張卡片，開啟屬於你的下一個思考 <span></span></p>
+    </section>
+
+    <section class="insights-section" id="insights" aria-labelledby="insights-heading">
+      <div class="insights-wash" aria-hidden="true"></div>
+      <div class="section-heading section-heading-light">
+        <span class="heading-rule" aria-hidden="true"></span>
+        <div><p class="section-eyebrow">A JOURNEY BACK TO YOURSELF</p><h2 id="insights-heading">三大人生啟示：帶給我們最重要的領悟</h2></div>
+        <span class="heading-rule" aria-hidden="true"></span>
+      </div>
+      <div class="insight-grid">
+        <button class="insight-card insight-one" type="button" data-insight="0"><span class="insight-text"><span class="insight-number">1</span><strong>放下過去</strong><small>不再讓曾經的失敗與傷害<br>限制未來。</small><span class="insight-link">展開啟示 <b>↗</b></span></span><img src="./images/insight-release.jpg" alt="山路上的旅人背包" loading="lazy"></button>
+        <button class="insight-card insight-two" type="button" data-insight="1"><span class="insight-text"><span class="insight-number">2</span><strong>接納自己</strong><small>勇敢面對自己的缺點，<br>恐懼與內在陰影。</small><span class="insight-link">展開啟示 <b>↗</b></span></span><img src="./images/insight-acceptance-clean.jpg" alt="暖陽裡萌芽的新生命" loading="lazy"></button>
+        <button class="insight-card insight-three" type="button" data-insight="2"><span class="insight-text"><span class="insight-number">3</span><strong>重新選擇</strong><small>不重複舊有的生活模式，<br>創造新的可能。</small><span class="insight-link">展開啟示 <b>↗</b></span></span><img src="./images/insight-rechoose-clean.jpg" alt="指向遠方的古老羅盤" loading="lazy"></button>
+      </div>
+    </section>
+
+    <section class="closing-section" id="guide" aria-labelledby="closing-heading">
+      <div class="closing-copy">
+        <p class="section-eyebrow">A QUIET MOMENT OF CLARITY</p>
+        <h2 id="closing-heading">最後的感悟<span></span></h2>
+        <p>人生最困難的事情，有時候不是改變環境，<br class="desktop-break">而是放下那個已經習慣了痛苦、恐懼與自我否定的自己。</p>
+        <p><strong>放下執念，告別舊我；接納不完美，重新出發。</strong></p>
+        <p>人生下半場，最重要的不是證明過去有多成功，<br class="desktop-break">而是讓未來活得更自在、更清醒、更有價值。</p>
+      </div>
+      <div class="closing-visual" aria-label="坐在山巔，迎向日出的旅人">
+        <img src="./images/closing-sunrise-clean.jpg" alt="旅人靜坐山巔，遠望晨光" loading="lazy">
+        <blockquote>真正的重生，<br>是感謝過去的經歷，<br>然後勇敢走向新的自己。</blockquote>
+        <span class="sun-stroke" aria-hidden="true"></span>
+        <button class="button button-gold closing-cta" type="button" data-action="journey">開始你的重生之旅<span aria-hidden="true">›</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#home" aria-label="回到心靈成長 Journey 首頁">
+      <img class="brand-mark" src="./images/journey-logo.svg" alt="" aria-hidden="true">
+      <span class="brand-copy"><strong>心靈成長 <span>Journey</span></strong><small>探索內在・擁抱改變・迎向更好的自己</small></span>
+    </a>
+    <div class="footer-divider" aria-hidden="true"></div>
+    <p class="footer-note">探索內在 · 擁抱改變 · 迎向更好的自己</p>
+    <nav class="social-links" aria-label="社群與訂閱連結">
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="開啟 YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7a3 3 0 0 0-2.1-2.1C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7a31 31 0 0 0-.5 5 31 31 0 0 0 .5 5 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5A3 3 0 0 0 23 17a31 31 0 0 0 .5-5 31 31 0 0 0-.5-5ZM9.7 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="開啟 Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.3 21v-8h2.8l.4-3.2h-3.2V7.7c0-.9.3-1.6 1.6-1.6h1.7V3.2c-.3 0-1.3-.2-2.6-.2-2.7 0-4.5 1.7-4.5 4.6v2.2h-3v3.2h3v8h3.8Z"/></svg></a>
+      <a href="./feed.xml" aria-label="訂閱 RSS 心靈文章" title="RSS 訂閱"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2"/><path d="M3 11a10 10 0 0 1 10 10M3 4a17 17 0 0 1 17 17"/></svg></a>
+    </nav>
+    <span class="copyright">© <span id="year">2026</span> Journey of Self. Be gentle with your becoming.</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog class="experience-dialog" id="experience-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-frame">
+      <button class="dialog-close" type="button" data-close-dialog aria-label="關閉視窗">×</button>
+      <p class="dialog-kicker" id="dialog-kicker">JOURNEY WITHIN</p>
+      <h2 id="dialog-title">心靈成長 Journey</h2>
+      <div class="dialog-body" id="dialog-body"></div>
+    </div>
+  </dialog>
+</body>
+</html>

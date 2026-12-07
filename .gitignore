@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+.cache/
+.vite/
+.playwright-mcp/
+coverage/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+tmp/
+temp/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Generated app data
+webdev.config
+.webdev/
+.manus-logs/
