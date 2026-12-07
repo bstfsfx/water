@@ -215,6 +215,7 @@
 <link id="journey-inside-nav-unified-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap">
 <style id="journey-inside-nav-unified">
 /* Journey Inside navigation baseline */
+svg[hidden] { display: none !important; }
 .site-header {
   font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
   color: #fff;
@@ -329,12 +330,24 @@
   box-shadow: 0 1px 9px rgba(11,19,29,.16);
 }
 .site-header .icon-button,
-.site-header .mobile-menu,
-.site-header .menu-trigger,
-.site-header .menu-toggle,
 .site-header .search-toggle,
 .site-header .search-trigger {
   display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+.site-header .mobile-menu,
+.site-header .menu-trigger,
+.site-header .menu-toggle {
+  display: none;
   place-items: center;
   width: 42px;
   height: 42px;
@@ -454,12 +467,12 @@
           <article class="journey-card">
             <span class="card-number" aria-hidden="true">2</span>
             <p class="card-kicker">Journey Inside</p>
-            <h2>放下過去，迎向新生</h2>
-            <p>循著榮格的智慧，停止讓昨天的傷口與舊有思考模式定義現在，接納不完美，為重新選擇騰出空間。適合準備告別舊我的人。</p>
+            <h2>你的形象，決定你的命運</h2>
+            <p>卡爾・榮格：改變內在形象，就能改變人生軌跡。你如何看待自己，決定你的人生方向；改變內在認知，開啟全新的人生可能。適合探索真實自我、重塑人生的人。</p>
             <ul class="card-features">
-              <li>七個重要觀念</li>
-              <li>三個人生啟示</li>
-              <li>內在對話</li>
+              <li>七個重要觀念：改變內在形象，重塑人生軌跡</li>
+              <li>三大人生啟示：帶給我們最重要的領悟</li>
+              <li>改變自我認知、提升自我覺察、建立內在價值</li>
             </ul>
             <a class="card-link" href="./journey%20inside/index.html">進入 Journey Inside <span aria-hidden="true">›</span></a>
           </article>

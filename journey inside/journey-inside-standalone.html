@@ -123,12 +123,24 @@
   box-shadow: 0 1px 9px rgba(11,19,29,.16);
 }
 .site-header .icon-button,
-.site-header .mobile-menu,
-.site-header .menu-trigger,
-.site-header .menu-toggle,
 .site-header .search-toggle,
 .site-header .search-trigger {
   display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+.site-header .mobile-menu,
+.site-header .menu-trigger,
+.site-header .menu-toggle {
+  display: none;
   place-items: center;
   width: 42px;
   height: 42px;
@@ -347,6 +359,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #e8b531; outline-offs
 @media (max-width: 420px) { .hero h1 { font-size: 43px; }.concept-text h3 { font-size: 14px; }.concept-text p { font-size: 11px; }.header-actions { margin-left: auto; }.eyebrow { font-size: 12px; } }
 
 /* Plain-script responsive safeguards */
+svg[hidden] { display: none !important; }
 [hidden] { display: none !important; }
 img, svg { max-width: 100%; }
 .search-close-icon { font-size: 26px; line-height: 1; }
@@ -376,7 +389,7 @@ img, svg { max-width: 100%; }
           <span class="search-close-icon" hidden aria-hidden="true">×</span>
         </button>
         <button class="mobile-menu" type="button" id="menu-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="primary-nav">
-          <span class="menu-icon" aria-hidden="true">☰</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
           <span class="close-icon" aria-hidden="true" hidden>×</span>
         </button>
       </div>
@@ -478,7 +491,7 @@ img, svg { max-width: 100%; }
   <script>
 (() => {
   const menuToggle = document.getElementById("menu-toggle");
-  const menuIcon = menuToggle?.querySelector(".menu-icon");
+  const menuIcon = menuToggle?.querySelector("svg");
   const closeIcon = menuToggle?.querySelector(".close-icon");
   const nav = document.getElementById("primary-nav");
   const searchToggle = document.getElementById("search-toggle");
@@ -499,7 +512,7 @@ img, svg { max-width: 100%; }
     nav.classList.remove("is-open", "open");
     menuToggle.setAttribute("aria-expanded", "false");
     menuToggle.setAttribute("aria-label", "開啟選單");
-    if (menuIcon) menuIcon.hidden = false;
+    if (menuIcon) menuIcon.removeAttribute("hidden");
     if (closeIcon) closeIcon.hidden = true;
   }
 
@@ -510,7 +523,7 @@ img, svg { max-width: 100%; }
     nav.classList.toggle("open", willOpen); // Matches the shared Journey stylesheet.
     menuToggle.setAttribute("aria-expanded", String(willOpen));
     menuToggle.setAttribute("aria-label", willOpen ? "關閉選單" : "開啟選單");
-    if (menuIcon) menuIcon.hidden = willOpen;
+    if (menuIcon) menuIcon.toggleAttribute("hidden", willOpen);
     if (closeIcon) closeIcon.hidden = !willOpen;
     if (willOpen) closeSearch();
   }

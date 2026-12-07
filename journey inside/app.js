@@ -1,6 +1,6 @@
 (() => {
   const menuToggle = document.getElementById("menu-toggle");
-  const menuIcon = menuToggle?.querySelector(".menu-icon");
+  const menuIcon = menuToggle?.querySelector("svg");
   const closeIcon = menuToggle?.querySelector(".close-icon");
   const nav = document.getElementById("primary-nav");
   const searchToggle = document.getElementById("search-toggle");
@@ -21,7 +21,7 @@
     nav.classList.remove("is-open", "open");
     menuToggle.setAttribute("aria-expanded", "false");
     menuToggle.setAttribute("aria-label", "開啟選單");
-    if (menuIcon) menuIcon.hidden = false;
+    if (menuIcon) menuIcon.removeAttribute("hidden");
     if (closeIcon) closeIcon.hidden = true;
   }
 
@@ -32,7 +32,7 @@
     nav.classList.toggle("open", willOpen); // Matches the shared Journey stylesheet.
     menuToggle.setAttribute("aria-expanded", String(willOpen));
     menuToggle.setAttribute("aria-label", willOpen ? "關閉選單" : "開啟選單");
-    if (menuIcon) menuIcon.hidden = willOpen;
+    if (menuIcon) menuIcon.toggleAttribute("hidden", willOpen);
     if (closeIcon) closeIcon.hidden = !willOpen;
     if (willOpen) closeSearch();
   }

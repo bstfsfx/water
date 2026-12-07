@@ -12,6 +12,7 @@
 <link id="journey-inside-nav-unified-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap">
 <style id="journey-inside-nav-unified">
 /* Journey Inside navigation baseline */
+svg[hidden] { display: none !important; }
 .site-header {
   font-family: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
   color: #fff;
@@ -126,12 +127,24 @@
   box-shadow: 0 1px 9px rgba(11,19,29,.16);
 }
 .site-header .icon-button,
-.site-header .mobile-menu,
-.site-header .menu-trigger,
-.site-header .menu-toggle,
 .site-header .search-toggle,
 .site-header .search-trigger {
   display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+.site-header .mobile-menu,
+.site-header .menu-trigger,
+.site-header .menu-toggle {
+  display: none;
   place-items: center;
   width: 42px;
   height: 42px;
@@ -216,7 +229,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
         </button>
         <button class="icon-button menu-trigger" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="mobile-nav">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
         </button>
       </div>
     </div>
