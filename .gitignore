@@ -31,3 +31,4 @@ temp/
 webdev.config
 .webdev/
 .manus-logs/
+.vercel
