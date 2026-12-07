@@ -49,13 +49,6 @@ const insights = [
   { title: "重新選擇", short: "不重複舊有的生活模式，創造新的可能。", detail: "新的生活未必從遠大的計畫開始。它可能是一次誠實的對話、一個清楚的界線，或在熟悉的岔路口，為自己選一個更自在的答案。", practice: "找到一個可以重新選擇的小地方，替自己留下行動的空間。" }
 ];
 
-const segments = [
-  { image: "./images/hero-journey-clean.jpg", caption: "有些時候，重生始於放下那個已經走完的自己。" },
-  { image: "./images/concept-release-clean.jpg", caption: "不是忘記發生過什麼，而是不再讓它決定你是誰。" },
-  { image: "./images/concept-acceptance-clean.jpg", caption: "當你願意接納不完美，新的一頁也就有了空間。" },
-  { image: "./images/concept-transformation-clean.jpg", caption: "把感謝帶給過去，把勇氣留給前方。" }
-];
-
 const dialog = document.getElementById("experience-dialog");
 const dialogTitle = document.getElementById("dialog-title");
 const dialogKicker = document.getElementById("dialog-kicker");
@@ -67,10 +60,7 @@ const searchToggle = document.querySelector(".search-toggle");
 const searchPanel = document.getElementById("search-panel");
 const searchInput = document.getElementById("site-search");
 const searchResults = document.getElementById("search-results");
-let playbackTimer = null;
 let toastTimer = null;
-let activeSegment = 0;
-let playing = false;
 
 function showToast(message) {
   toast.textContent = message;
@@ -80,7 +70,6 @@ function showToast(message) {
 }
 
 function openDialog({ title, kicker = "JOURNEY WITHIN", content }) {
-  stopPlayback();
   dialogTitle.textContent = title;
   dialogKicker.textContent = kicker;
   dialogBody.innerHTML = content;
@@ -89,7 +78,6 @@ function openDialog({ title, kicker = "JOURNEY WITHIN", content }) {
 }
 
 function closeDialog() {
-  stopPlayback();
   if (dialog.open) dialog.close();
 }
 
@@ -97,8 +85,6 @@ dialog.addEventListener("click", (event) => {
   if (event.target === dialog) closeDialog();
   if (event.target.closest("[data-close-dialog]")) closeDialog();
 });
-dialog.addEventListener("close", stopPlayback);
-dialog.addEventListener("cancel", stopPlayback);
 document.querySelectorAll("[data-close-dialog]").forEach((button) => button.addEventListener("click", closeDialog));
 
 function articleMarkup(description, practice) {
@@ -131,80 +117,6 @@ function openAbout() {
     kicker: "CARL GUSTAV JUNG · 1875–1961",
     content: `<p class="dialog-lead">瑞士精神科醫師與心理學家卡爾・古斯塔夫・榮格，將終身發展視為一段逐漸認識並整合自己的旅程。他提出「個體化」的觀念：不是成為別人眼中的完美，而是在覺察中，慢慢活成更完整的自己。</p><ul class="wisdom-list"><li><strong>看見陰影：</strong>留心那些我們不願承認、卻可能影響選擇的感受與需要。</li><li><strong>讓內在對話：</strong>理性、情緒、記憶與渴望都值得被傾聽，不必由其中一個聲音獨自掌舵。</li><li><strong>朝向完整：</strong>接納並整合不同的自己；成長是一段過程，不是一場必須交出的成績。</li></ul><p class="practice-note">這是一段心靈教育內容，不取代心理治療或專業醫療。如正面臨危機或持續困擾，請尋求合格的在地專業協助。</p>`
   });
-}
-
-function renderMedia() {
-  const segment = segments[activeSegment];
-  const image = dialogBody.querySelector(".media-stage img");
-  const caption = dialogBody.querySelector(".media-caption");
-  const stage = dialogBody.querySelector(".media-stage");
-  const progress = dialogBody.querySelector(".media-progress span");
-  const timer = dialogBody.querySelector(".media-time");
-  if (!image || !caption || !stage || !progress || !timer) return;
-  image.src = segment.image;
-  caption.textContent = segment.caption;
-  stage.classList.toggle("is-playing", playing);
-  progress.style.width = `${((activeSegment + (playing ? .35 : 0)) / segments.length) * 100}%`;
-  timer.textContent = `${String(activeSegment * 5).padStart(2, "0")} : 00 / 00 : 20`;
-  const playButton = dialogBody.querySelector("[data-media-play]");
-  if (playButton) {
-    playButton.textContent = playing ? "暫停" : activeSegment >= segments.length ? "重新播放" : "播放短片";
-    playButton.setAttribute("aria-label", playing ? "暫停短片" : "播放短片");
-  }
-}
-
-function stopPlayback() {
-  playing = false;
-  clearTimeout(playbackTimer);
-  playbackTimer = null;
-  if (dialogBody.querySelector(".media-stage")) renderMedia();
-}
-
-function nextSegment() {
-  if (!playing) return;
-  if (activeSegment >= segments.length - 1) {
-    activeSegment = segments.length;
-    playing = false;
-    playbackTimer = null;
-    const caption = dialogBody.querySelector(".media-caption");
-    const stage = dialogBody.querySelector(".media-stage");
-    const progress = dialogBody.querySelector(".media-progress span");
-    if (caption) caption.textContent = "旅程不必一步到位。今天，你已經為自己留下一點新的空間。";
-    if (stage) stage.classList.remove("is-playing");
-    if (progress) progress.style.width = "100%";
-    const playButton = dialogBody.querySelector("[data-media-play]");
-    if (playButton) playButton.textContent = "重新播放";
-    return;
-  }
-  activeSegment += 1;
-  renderMedia();
-  playbackTimer = setTimeout(nextSegment, 5000);
-}
-
-function togglePlayback() {
-  if (activeSegment >= segments.length) activeSegment = 0;
-  if (playing) {
-    playing = false;
-    clearTimeout(playbackTimer);
-    playbackTimer = null;
-    renderMedia();
-    return;
-  }
-  playing = true;
-  renderMedia();
-  playbackTimer = setTimeout(nextSegment, 5000);
-}
-
-function openFilm() {
-  activeSegment = 0;
-  openDialog({
-    title: "放下過去，迎向新生",
-    kicker: "A MOMENT FOR YOURSELF · 20 秒光影短章",
-    content: `<div class="media-player"><div class="media-stage is-playing"><img src="./images/hero-journey-clean.jpg" alt="日出山巔的旅程畫面"><div class="media-caption" aria-live="polite">${segments[0].caption}</div></div><div class="media-controls"><button type="button" data-media-play aria-label="暫停短片">暫停</button><div class="media-progress" aria-label="播放進度"><span></span></div><span class="media-time">00 : 00 / 00 : 20</span></div><p class="cinema-description">四幅來自旅途的畫面，陪你停留片刻，想一想：如果不再被過去定義，我願意往哪裡走？</p></div>`,
-  });
-  playing = true;
-  renderMedia();
-  playbackTimer = setTimeout(nextSegment, 5000);
 }
 
 function openJournal() {
@@ -326,7 +238,6 @@ searchResults.addEventListener("click", (event) => {
 function handleAction(event) {
   const action = event.target.closest("[data-action]")?.dataset.action;
   if (!action) return;
-  if (action === "watch") openFilm();
   if (action === "about") openAbout();
   if (action === "journey") openJournal();
 }
@@ -339,9 +250,6 @@ document.getElementById("concept-grid").addEventListener("click", (event) => {
 document.querySelector(".insight-grid").addEventListener("click", (event) => {
   const card = event.target.closest("[data-insight]");
   if (card) openInsight(Number(card.dataset.insight));
-});
-dialogBody.addEventListener("click", (event) => {
-  if (event.target.closest("[data-media-play]")) togglePlayback();
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();

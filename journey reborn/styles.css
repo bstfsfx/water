@@ -72,8 +72,6 @@ a { color: inherit; }
 .button-gold { color: #302819; background: linear-gradient(135deg, #f6d886, #e9bb56); box-shadow: 0 7px 20px rgba(18,24,30,.19); }
 .button-gold:hover { box-shadow: 0 9px 26px rgba(14,24,36,.31); background: linear-gradient(135deg, #ffe7a1, #f0c25c); }
 .hero-cta { min-width: 166px; padding: 12px 19px 12px 14px; font-size: 17px; }
-.play-icon { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; color: var(--gold); background: var(--deep-navy); font: 10px var(--sans); padding-left: 2px; }
-.button-arrow { margin-left: 6px; font: 27px/14px var(--sans); }
 .hero-note { position: absolute; z-index: 1; right: 5.8%; bottom: 8%; color: #fff9ea; text-shadow: 0 2px 12px #1c2432; font: 600 clamp(17px, 2.15vw, 26px)/1.55 var(--serif); letter-spacing: .15em; text-decoration: none; transform: rotate(-5deg); }
 .hero-note span { display: block; width: 84%; border-bottom: 1px solid var(--gold); margin-top: 5px; color: transparent; transform: rotate(-5deg); }
 .scroll-cue { position: absolute; bottom: 20px; left: 50%; display: flex; align-items: center; gap: 8px; color: rgba(255,255,255,.74); font-size: 9px; letter-spacing: .2em; text-decoration: none; transform: translateX(-50%); }
@@ -187,19 +185,6 @@ a { color: inherit; }
 .wisdom-list li { padding: 13px 0; border-top: 1px solid rgba(75,66,53,.16); color: #373b3c; font: 500 14px/1.8 var(--serif); }
 .wisdom-list strong { color: #815f24; }
 .practice-note { margin: 17px 0; padding: 13px 16px; border-left: 2px solid #d2a542; border-radius: 0 8px 8px 0; color: #4e4c46; background: #f1eadc; font: 500 13px/1.8 var(--serif); }
-.media-player { overflow: hidden; border: 1px solid rgba(238,210,157,.45); border-radius: 13px; background: #101e2a; color: #fff; }
-.media-stage { position: relative; aspect-ratio: 16/8.5; overflow: hidden; background: #18263a; }
-.media-stage img { display: block; width: 100%; height: 100%; object-fit: cover; opacity: .84; transform: scale(1.04); transition: transform 5s linear, opacity .6s; }
-.media-stage.is-playing img { transform: scale(1.16); opacity: 1; }
-.media-stage::after { position: absolute; inset: 40% 0 0; content: ""; background: linear-gradient(transparent,rgba(5,16,29,.8)); pointer-events: none; }
-.media-caption { position: absolute; z-index: 1; inset: auto 22px 18px; color: #fff9eb; font: 600 clamp(14px, 3.4vw, 20px)/1.6 var(--serif); letter-spacing: .06em; text-shadow: 0 2px 6px rgba(0,0,0,.4); }
-.media-controls { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
-.media-controls button { padding: 7px 11px; border: 1px solid rgba(239,215,173,.5); border-radius: 99px; color: #fff3d9; background: rgba(255,255,255,.08); cursor: pointer; font-size: 12px; }
-.media-controls button:hover { background: rgba(255,255,255,.18); }
-.media-progress { height: 3px; flex: 1; border-radius: 99px; overflow: hidden; background: rgba(255,255,255,.24); }
-.media-progress span { display: block; height: 100%; width: 0; background: #edc663; transition: width .3s linear; }
-.media-time { min-width: 74px; color: rgba(255,255,255,.72); text-align: right; font: 11px var(--sans); }
-.cinema-description { color: rgba(255,255,255,.78); margin: 0; padding: 0 14px 14px; font: 12px/1.7 var(--serif); }
 .journal-form label { display: block; margin-bottom: 8px; color: #343733; font: 700 14px var(--serif); }
 .journal-form textarea { display: block; width: 100%; min-height: 122px; resize: vertical; padding: 13px; border: 1px solid #d3c6af; border-radius: 10px; color: #27323a; background: #fffdf8; line-height: 1.7; }
 .journal-form textarea:focus { outline: 3px solid rgba(226,184,92,.28); border-color: #b68b3a; }
@@ -333,10 +318,6 @@ a { color: inherit; }
   .copyright { right: 18px; bottom: 8px; left: 19px; font-size: 8px; }
   .dialog-frame { padding: 23px 19px 25px; }
   .dialog-close { width: 32px; height: 32px; }
-  .media-stage { aspect-ratio: 4/3; }
-  .media-controls { gap: 7px; padding: 10px 9px; }
-  .media-controls button { padding-inline: 8px; font-size: 11px; }
-  .media-time { min-width: 62px; font-size: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }

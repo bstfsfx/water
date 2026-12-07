@@ -7,10 +7,7 @@
   const searchInput = document.getElementById("site-search");
   const searchIcon = searchToggle?.querySelector("svg");
   const searchCloseIcon = searchToggle?.querySelector(".search-close-icon");
-  const videoModal = document.getElementById("video-modal");
-  const modalClose = document.getElementById("modal-close");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let lastVideoTrigger = null;
 
   function scrollToTarget(target) {
     if (!target) return;
@@ -91,24 +88,6 @@
     }
   }
 
-  function openVideo(trigger) {
-    if (!videoModal) return;
-    lastVideoTrigger = trigger || document.activeElement;
-    closeMenu();
-    closeSearch();
-    videoModal.hidden = false;
-    document.body.style.overflow = "hidden";
-    window.setTimeout(() => modalClose?.focus(), 40);
-  }
-
-  function closeVideo() {
-    if (!videoModal || videoModal.hidden) return;
-    videoModal.hidden = true;
-    document.body.style.overflow = "";
-    if (lastVideoTrigger && typeof lastVideoTrigger.focus === "function") lastVideoTrigger.focus();
-    lastVideoTrigger = null;
-  }
-
   menuToggle?.addEventListener("click", toggleMenu);
   document.querySelectorAll("[data-target]").forEach((button) => {
     button.addEventListener("click", () => go(button.dataset.target));
@@ -127,10 +106,7 @@
     // Keep typing responsive; Enter jumps to the best matching section or card.
   });
 
-  document.getElementById("hero-video")?.addEventListener("click", (event) => openVideo(event.currentTarget));
-  document.getElementById("finale-video")?.addEventListener("click", (event) => openVideo(event.currentTarget));
-  modalClose?.addEventListener("click", closeVideo);
-  videoModal?.addEventListener("click", (event) => { if (event.target === videoModal) closeVideo(); });
+  document.getElementById("finale-journal")?.addEventListener("click", () => go("concepts"));
 
   document.querySelectorAll(".concept-card").forEach((card) => {
     card.addEventListener("click", () => {
@@ -150,6 +126,5 @@
     if (event.key !== "Escape") return;
     closeMenu();
     closeSearch();
-    closeVideo();
   });
 })();
